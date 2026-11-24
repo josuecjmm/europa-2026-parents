@@ -1,0 +1,3037 @@
+{
+  "trip": {
+    "title": "Viaje a Europa 2026",
+    "start": "2026-11-27",
+    "end": "2026-12-09",
+    "homeTz": "America/Costa_Rica",
+    "awayTz": "Europe/Madrid"
+  },
+  "timezones": {
+    "America/Costa_Rica": {
+      "short": "CR",
+      "long": "hora de Costa Rica"
+    },
+    "Europe/Madrid": {
+      "short": "ES",
+      "long": "hora de España"
+    },
+    "Europe/Paris": {
+      "short": "FR",
+      "long": "hora de Francia"
+    },
+    "Europe/Brussels": {
+      "short": "BE",
+      "long": "hora de Bélgica"
+    },
+    "Europe/Amsterdam": {
+      "short": "NL",
+      "long": "hora de Países Bajos"
+    },
+    "Europe/Luxembourg": {
+      "short": "LU",
+      "long": "hora de Luxemburgo"
+    }
+  },
+  "places": {
+    "SJO": {
+      "name": "Aeropuerto Juan Santamaría (SJO)",
+      "city": "San José, Costa Rica",
+      "maps": "Aeropuerto Internacional Juan Santamaría, Alajuela, Costa Rica"
+    },
+    "CDG": {
+      "name": "Aeropuerto París-Charles de Gaulle (CDG)",
+      "city": "París, Francia",
+      "maps": "Aeropuerto Charles de Gaulle Terminal 2, Roissy-en-France, Francia"
+    },
+    "MAD": {
+      "name": "Aeropuerto Madrid-Barajas (MAD)",
+      "city": "Madrid, España",
+      "maps": "Aeropuerto Madrid-Barajas Terminal 2, Madrid, España"
+    },
+    "AIRBNB-MADRID-1": {
+      "name": "Airbnb · Habitación en Madrid",
+      "city": "Puerta Bonita, Carabanchel, Madrid",
+      "address": "Calle de Álvarez Abellán, 37, 28025 Madrid",
+      "maps": "Calle de Álvarez Abellán, 37, 28025 Madrid, España",
+      "lat": 40.3848,
+      "lng": -3.732
+    },
+    "CHAMARTIN": {
+      "name": "Estación Madrid Chamartín-Clara Campoamor",
+      "city": "Chamartín, Madrid",
+      "address": "Calle de Agustín de Foxá, s/n, 28036 Madrid",
+      "maps": "Estación de Madrid Chamartín-Clara Campoamor, Madrid",
+      "lat": 40.4722,
+      "lng": -3.6826
+    },
+    "SEGOVIA-GUIOMAR": {
+      "name": "Estación Segovia-Guiomar",
+      "city": "Segovia (a 5 km del centro)",
+      "maps": "Estación de Segovia-Guiomar, Segovia",
+      "lat": 40.9101,
+      "lng": -4.0948
+    },
+    "SEGOVIA-ACUEDUCTO": {
+      "name": "Acueducto de Segovia",
+      "city": "Plaza del Azoguejo, Segovia",
+      "maps": "Acueducto de Segovia, Plaza del Azoguejo, Segovia",
+      "lat": 40.9481,
+      "lng": -4.1184
+    },
+    "BRU": {
+      "name": "Aeropuerto de Bruselas (BRU)",
+      "city": "Zaventem, Bélgica",
+      "maps": "Brussels Airport, Zaventem, Belgium",
+      "lat": 50.901,
+      "lng": 4.4844
+    },
+    "BRU-CENTRAL": {
+      "name": "Estación Bruxelles-Central",
+      "city": "Centro de Bruselas",
+      "maps": "Gare de Bruxelles-Central, Brussels",
+      "lat": 50.8455,
+      "lng": 4.3571
+    },
+    "AIRBNB-BRU-1": {
+      "name": "Airbnb · Habitación en Bruselas",
+      "city": "Saint-Gilles, Bruselas",
+      "address": "Rue de Mérode 191, 1060 Saint-Gilles, Bruselas",
+      "maps": "Rue de Mérode 191, 1060 Saint-Gilles, Bruxelles, Belgique",
+      "lat": 50.8313,
+      "lng": 4.3342
+    },
+    "BRU-MIDI": {
+      "name": "Estación Bruxelles-Midi / Brussel-Zuid",
+      "city": "Saint-Gilles, Bruselas (a 7 min a pie del Airbnb)",
+      "maps": "Gare de Bruxelles-Midi, Brussels",
+      "lat": 50.8358,
+      "lng": 4.336
+    },
+    "BRU-GRANDPLACE": {
+      "name": "Grand-Place",
+      "city": "Centro histórico de Bruselas",
+      "maps": "Grand-Place, 1000 Bruxelles",
+      "lat": 50.8467,
+      "lng": 4.3525
+    },
+    "BRU-TOUR-MEETING": {
+      "name": "Punto de encuentro: Carrefour de l'Europe",
+      "city": "Frente a la estación Bruxelles-Central",
+      "address": "Carrefour de l'Europe, 1000 Bruxelles",
+      "maps": "Carrefour de l'Europe, 1000 Bruxelles, Belgium",
+      "lat": 50.8459,
+      "lng": 4.3566
+    },
+    "BRUJAS": {
+      "name": "Brujas (Brugge)",
+      "city": "Bélgica, a 1 h de Bruselas",
+      "maps": "Markt, Brugge, Belgium",
+      "lat": 51.2089,
+      "lng": 3.2242
+    },
+    "BRU-TOUR-DROPOFF": {
+      "name": "Llegada del tour: Boulevard Pachéco",
+      "city": "Centro de Bruselas, a 12 min a pie de Bruxelles-Central",
+      "address": "Boulevard Pachéco, 1000 Bruxelles",
+      "maps": "Boulevard Pachéco, 1000 Bruxelles, Belgium",
+      "lat": 50.8538,
+      "lng": 4.3634
+    },
+    "BRU-HILTON": {
+      "name": "Punto de encuentro: frente al Hotel Hilton",
+      "city": "Carrefour de l'Europe 3, junto a Bruxelles-Central",
+      "address": "Carrefour de l'Europe 3, 1000 Bruxelles",
+      "maps": "Hilton Brussels Grand Place, Carrefour de l'Europe 3, 1000 Bruxelles",
+      "lat": 50.8457,
+      "lng": 4.356
+    },
+    "AMSTERDAM": {
+      "name": "Ámsterdam (Plaza Dam)",
+      "city": "Países Bajos, a 3 h de Bruselas",
+      "maps": "Dam Square, Amsterdam",
+      "lat": 52.3731,
+      "lng": 4.8926
+    },
+    "DINANT": {
+      "name": "Dinant",
+      "city": "Valonia, Bélgica, junto al río Mosa",
+      "maps": "Collégiale Notre-Dame de Dinant",
+      "lat": 50.2606,
+      "lng": 4.9122
+    },
+    "LUXEMBURGO": {
+      "name": "Ciudad de Luxemburgo (Place d'Armes)",
+      "city": "Luxemburgo",
+      "maps": "Place d'Armes, Luxembourg",
+      "lat": 49.6116,
+      "lng": 6.13
+    },
+    "KOEKELBERG": {
+      "name": "Basílica del Sagrado Corazón (Koekelberg)",
+      "city": "Koekelberg, Bruselas",
+      "address": "Parvis de la Basilique 1, 1083 Bruxelles",
+      "maps": "Basilique nationale du Sacré-Cœur de Koekelberg",
+      "lat": 50.8667,
+      "lng": 4.3172
+    },
+    "SABLON": {
+      "name": "Place du Grand Sablon",
+      "city": "Barrio del Sablon, Bruselas",
+      "maps": "Place du Grand Sablon, Bruxelles",
+      "lat": 50.8405,
+      "lng": 4.3555
+    },
+    "AIRBNB-MADRID-2": {
+      "name": "Airbnb · Habitación en Madrid (Fuencarral)",
+      "city": "Valverde, Fuencarral, Madrid",
+      "address": "Calle de Caldas de Estrach, 6, 28034 Madrid",
+      "maps": "Calle de Caldas de Estrach, 6, 28034 Madrid, España",
+      "lat": 40.4946,
+      "lng": -3.6975
+    },
+    "LAS-ROZAS-VILLAGE": {
+      "name": "Las Rozas Village",
+      "city": "Las Rozas de Madrid (outlet de marcas)",
+      "maps": "Las Rozas Village, Las Rozas de Madrid",
+      "lat": 40.5189,
+      "lng": -3.9013
+    },
+    "LAS-ROZAS-STYLE": {
+      "name": "Las Rozas The Style Outlets (antes “Factory”)",
+      "city": "Las Rozas de Madrid, a 1 km del Village",
+      "maps": "Las Rozas The Style Outlets, Calle de Pablo Neruda, Las Rozas de Madrid",
+      "lat": 40.5175,
+      "lng": -3.8893
+    },
+    "X-MADRID": {
+      "name": "Centro Comercial X-Madrid (Motocard)",
+      "city": "Alcorcón, al suroeste de Madrid",
+      "address": "Calle Oslo, 53, 28922 Alcorcón",
+      "maps": "Centro Comercial X-Madrid, Calle Oslo 53, Alcorcón",
+      "lat": 40.3398,
+      "lng": -3.8483
+    },
+    "PRIMARK-GRANVIA": {
+      "name": "Primark Gran Vía",
+      "city": "Centro de Madrid",
+      "maps": "Primark, Gran Vía 32, Madrid",
+      "lat": 40.4203,
+      "lng": -3.7034
+    },
+    "RASTRO": {
+      "name": "El Rastro",
+      "city": "La Latina, centro de Madrid",
+      "maps": "El Rastro, Calle de la Ribera de Curtidores, Madrid",
+      "lat": 40.4086,
+      "lng": -3.7073
+    },
+    "ATOCHA": {
+      "name": "Estación Madrid-Puerta de Atocha",
+      "city": "Atocha, Madrid (trenes de alta velocidad)",
+      "maps": "Estación de Madrid Puerta de Atocha - Almudena Grandes",
+      "lat": 40.4065,
+      "lng": -3.6895
+    },
+    "MALAGA-MZ": {
+      "name": "Estación Málaga-María Zambrano",
+      "city": "Málaga, a 20 min a pie del centro",
+      "maps": "Estación de Málaga María Zambrano",
+      "lat": 36.7116,
+      "lng": -4.4324
+    },
+    "MALAGA-CENTRO": {
+      "name": "Centro de Málaga (Calle Larios)",
+      "city": "Centro histórico de Málaga",
+      "maps": "Calle Marqués de Larios, Málaga",
+      "lat": 36.7197,
+      "lng": -4.4216
+    },
+    "NORBER-ALONSO": {
+      "name": "Norber Alonso CSC",
+      "city": "Cruz de Humilladero, Málaga",
+      "address": "Calle la Bohème, 46, 29006 Málaga",
+      "maps": "Calle la Bohème 46, 29006 Málaga, España",
+      "lat": 36.7108,
+      "lng": -4.4719
+    },
+    "SOL": {
+      "name": "Puerta del Sol",
+      "city": "Centro de Madrid",
+      "maps": "Puerta del Sol, Madrid",
+      "lat": 40.4169,
+      "lng": -3.7035
+    },
+    "TEAPOTS": {
+      "name": "Teapots (tienda de té)",
+      "city": "Calle de Postas 26, junto a la Plaza Mayor",
+      "address": "Calle de Postas, 26, 28012 Madrid",
+      "maps": "Teapots, Calle de Postas 26, Madrid",
+      "lat": 40.4153,
+      "lng": -3.7062
+    },
+    "RETIRO": {
+      "name": "Parque del Retiro",
+      "city": "Centro de Madrid",
+      "maps": "Parque del Retiro, Madrid",
+      "lat": 40.4153,
+      "lng": -3.6845
+    },
+    "PRADO": {
+      "name": "Museo del Prado",
+      "city": "Paseo del Prado, Madrid",
+      "maps": "Museo del Prado, Madrid",
+      "lat": 40.4138,
+      "lng": -3.6921
+    }
+  },
+  "days": {
+    "2026-11-27": {
+      "city": "San José → París",
+      "tz": "America/Costa_Rica",
+      "summary": [
+        {
+          "t": "18:20",
+          "text": "Vuelo San José → París (AF589)"
+        }
+      ]
+    },
+    "2026-11-28": {
+      "city": "París → Madrid",
+      "tz": "Europe/Madrid",
+      "summary": [
+        {
+          "t": "11:50",
+          "text": "Llegada a París · migración"
+        },
+        {
+          "t": "15:20",
+          "text": "Llegada a Madrid"
+        },
+        {
+          "t": "16:40",
+          "text": "Check-in Airbnb Madrid"
+        }
+      ]
+    },
+    "2026-11-29": {
+      "city": "Madrid → Segovia",
+      "tz": "Europe/Madrid",
+      "summary": [
+        {
+          "t": "10:30",
+          "text": "Tren a Segovia"
+        },
+        {
+          "t": "",
+          "text": "Acueducto, Catedral y Alcázar"
+        },
+        {
+          "t": "17:21",
+          "text": "Tren de regreso a Madrid"
+        }
+      ]
+    },
+    "2026-11-30": {
+      "city": "Madrid → Bruselas",
+      "tz": "Europe/Madrid",
+      "summary": [
+        {
+          "t": "06:25",
+          "text": "Vuelo Madrid → Bruselas"
+        },
+        {
+          "t": "",
+          "text": "Grand-Place y mercado de Navidad"
+        }
+      ]
+    },
+    "2026-12-01": {
+      "city": "Excursión a Brujas",
+      "tz": "Europe/Brussels",
+      "summary": [
+        {
+          "t": "08:15",
+          "text": "Excursión a Brujas (tour en español)"
+        }
+      ]
+    },
+    "2026-12-02": {
+      "city": "Excursión a Ámsterdam",
+      "tz": "Europe/Brussels",
+      "summary": [
+        {
+          "t": "07:50",
+          "text": "Excursión a Ámsterdam (tour en español)"
+        }
+      ]
+    },
+    "2026-12-03": {
+      "city": "Excursión a Dinant y Luxemburgo",
+      "tz": "Europe/Brussels",
+      "summary": [
+        {
+          "t": "07:50",
+          "text": "Excursión a Dinant y Luxemburgo"
+        }
+      ]
+    },
+    "2026-12-04": {
+      "city": "Bruselas · día libre",
+      "tz": "Europe/Brussels",
+      "summary": [
+        {
+          "t": "",
+          "text": "Día libre: Basílica de Koekelberg y el Sablon"
+        }
+      ]
+    },
+    "2026-12-05": {
+      "city": "Bruselas → Madrid",
+      "tz": "Europe/Brussels",
+      "summary": [
+        {
+          "t": "09:20",
+          "text": "Vuelo Bruselas → Madrid"
+        },
+        {
+          "t": "14:00",
+          "text": "Check-in Airbnb Fuencarral"
+        }
+      ]
+    },
+    "2026-12-06": {
+      "city": "Madrid · día de compras",
+      "tz": "Europe/Madrid",
+      "summary": [
+        {
+          "t": "",
+          "text": "Compras: outlets de Las Rozas y Motocard"
+        }
+      ]
+    },
+    "2026-12-07": {
+      "city": "Madrid → Málaga",
+      "tz": "Europe/Madrid",
+      "summary": [
+        {
+          "t": "07:36",
+          "text": "Tren a Málaga"
+        },
+        {
+          "t": "10:50",
+          "text": "★ Norber Alonso"
+        },
+        {
+          "t": "18:35",
+          "text": "Tren de regreso a Madrid"
+        }
+      ]
+    },
+    "2026-12-08": {
+      "city": "Madrid · día libre",
+      "tz": "Europe/Madrid",
+      "summary": [
+        {
+          "t": "",
+          "text": "Día libre en el centro de Madrid"
+        },
+        {
+          "t": "13:00",
+          "text": "★ Comprar tés"
+        }
+      ]
+    },
+    "2026-12-09": {
+      "city": "Madrid → París → San José",
+      "tz": "Europe/Madrid",
+      "summary": [
+        {
+          "t": "10:00",
+          "text": "Vuelo Madrid → París → San José"
+        },
+        {
+          "t": "18:15",
+          "text": "Llegada a Costa Rica (hora CR)"
+        }
+      ]
+    }
+  },
+  "events": [
+    {
+      "id": "llegada-sjo",
+      "type": "airport",
+      "leg": "ida",
+      "title": "Llegar al aeropuerto",
+      "subtitle": "Juan Santamaría (SJO)",
+      "start": "2026-11-27T15:20:00-06:00",
+      "startTz": "America/Costa_Rica",
+      "end": "2026-11-27T18:20:00-06:00",
+      "endTz": "America/Costa_Rica",
+      "suggested": true,
+      "places": [
+        "SJO"
+      ],
+      "tips": [
+        "Para vuelos internacionales conviene llegar unas 3 horas antes.",
+        "Haga el check-in en línea en la app de Air France 30 horas antes del vuelo.",
+        "Lleve el pasaporte a mano. Lo van a pedir en el mostrador y en migración."
+      ]
+    },
+    {
+      "id": "af589",
+      "type": "flight",
+      "leg": "ida",
+      "title": "Vuelo San José → París",
+      "flight": "AF589",
+      "airline": "Air France",
+      "aircraft": "Airbus A350-900",
+      "cabin": "Económica",
+      "duration": "10 h 30 min",
+      "from": "SJO",
+      "to": "CDG",
+      "start": "2026-11-27T18:20:00-06:00",
+      "startTz": "America/Costa_Rica",
+      "end": "2026-11-28T11:50:00+01:00",
+      "endTz": "Europe/Paris",
+      "places": [
+        "SJO",
+        "CDG"
+      ],
+      "tips": [
+        "Es un vuelo nocturno. Intente dormir para llegar con energía.",
+        "Francia está 7 horas adelante de Costa Rica. Al llegar, cambie la hora del reloj.",
+        "Levántese a caminar por el pasillo cada par de horas y tome agua."
+      ]
+    },
+    {
+      "id": "conexion-cdg-ida",
+      "type": "connection",
+      "leg": "ida",
+      "title": "Conexión en París",
+      "subtitle": "1 h 20 min. Aquí pasa migración.",
+      "start": "2026-11-28T11:50:00+01:00",
+      "startTz": "Europe/Paris",
+      "end": "2026-11-28T13:10:00+01:00",
+      "endTz": "Europe/Paris",
+      "places": [
+        "CDG"
+      ],
+      "tips": [
+        "La conexión es corta: vaya directo, sin detenerse en tiendas.",
+        "Siga los letreros de “Correspondances / Connecting flights” hacia el vuelo a Madrid.",
+        "Aquí pasa migración para entrar a Europa (espacio Schengen), no en Madrid. Tenga a mano la sección “Aduanas”.",
+        "En la primera entrada le pueden tomar foto y huellas (sistema EES). Es normal.",
+        "Después pasa otra vez por seguridad. Revise en las pantallas la puerta del vuelo AF1600."
+      ]
+    },
+    {
+      "id": "af1600",
+      "type": "flight",
+      "leg": "ida",
+      "title": "Vuelo París → Madrid",
+      "flight": "AF1600",
+      "airline": "Air France",
+      "aircraft": "Airbus A321",
+      "cabin": "Económica",
+      "duration": "2 h 10 min",
+      "from": "CDG",
+      "to": "MAD",
+      "start": "2026-11-28T13:10:00+01:00",
+      "startTz": "Europe/Paris",
+      "end": "2026-11-28T15:20:00+01:00",
+      "endTz": "Europe/Madrid",
+      "places": [
+        "CDG",
+        "MAD"
+      ],
+      "tips": [
+        "España tiene la misma hora que Francia.",
+        "Al llegar no pasa migración otra vez: ya entró a Europa en París.",
+        "Recoja el equipaje en la banda que indique la pantalla con el número AF1600."
+      ]
+    },
+    {
+      "id": "traslado-madrid",
+      "type": "transfer",
+      "leg": "ida",
+      "title": "Del aeropuerto al Airbnb",
+      "subtitle": "Uber, taxi o metro",
+      "start": "2026-11-28T15:20:00+01:00",
+      "startTz": "Europe/Madrid",
+      "end": "2026-11-28T16:40:00+01:00",
+      "endTz": "Europe/Madrid",
+      "suggested": true,
+      "places": [
+        "MAD",
+        "AIRBNB-MADRID-1"
+      ],
+      "transport": {
+        "to": "AIRBNB-MADRID-1",
+        "summary": "Con maletas, lo más fácil es Uber o taxi: unos 25–35 minutos.",
+        "car": [
+          "Uber: salga por la puerta de llegadas y siga los letreros de “VTC / Uber”.",
+          "Taxi: use solo la fila oficial de taxis blancos. La dirección queda fuera de la M-30, así que va con taxímetro (no aplica la tarifa fija de 33 €); calcule unos 30–40 €."
+        ],
+        "transit": [
+          "En la terminal, siga los letreros de Metro hasta la estación “Aeropuerto T1-T2-T3”.",
+          "Compre en la máquina una tarjeta Multi (2,50 € cada una) y cárguela con un billete sencillo + suplemento aeropuerto (unos 5 € por persona).",
+          "Tome la línea 8 (rosada) hasta el final: Nuevos Ministerios (unos 15 min).",
+          "Cambie a la línea 6 (gris, circular) en dirección Cuatro Caminos / Moncloa, y bájese en Oporto (13 paradas, unos 25 min).",
+          "Desde Oporto camine unos 6 minutos (450 m) hasta Calle de Álvarez Abellán, 37."
+        ],
+        "transitTime": "Unos 55–65 minutos en total"
+      },
+      "tips": [
+        "El check-in es desde las 16:00.",
+        "Avísele a Sandra (la anfitriona) por la app de Airbnb cuando vayan en camino."
+      ]
+    },
+    {
+      "id": "llegada-mad",
+      "type": "airport",
+      "leg": "regreso",
+      "title": "Llegar al aeropuerto",
+      "subtitle": "Madrid-Barajas (MAD)",
+      "start": "2026-12-09T07:30:00+01:00",
+      "startTz": "Europe/Madrid",
+      "end": "2026-12-09T10:00:00+01:00",
+      "endTz": "Europe/Madrid",
+      "places": [
+        "MAD"
+      ],
+      "tips": [
+        "Es la Terminal 2 (Air France). Confírmelo en la tarjeta de embarque o en la app de Air France.",
+        "Haga el check-in en línea en la app de Air France 30 horas antes.",
+        "Si compró algo con devolución de IVA (tax free), valídelo en el aeropuerto antes de documentar.",
+        "En París pasa migración de salida de Europa: tenga el pasaporte a mano."
+      ]
+    },
+    {
+      "id": "af1001",
+      "type": "flight",
+      "leg": "regreso",
+      "title": "Vuelo Madrid → París",
+      "flight": "AF1001",
+      "airline": "Air France (operado por HOP)",
+      "aircraft": "Embraer 190",
+      "cabin": "Económica",
+      "duration": "2 h 10 min",
+      "from": "MAD",
+      "to": "CDG",
+      "start": "2026-12-09T10:00:00+01:00",
+      "startTz": "Europe/Madrid",
+      "end": "2026-12-09T12:10:00+01:00",
+      "endTz": "Europe/Paris",
+      "places": [
+        "MAD",
+        "CDG"
+      ],
+      "tips": [
+        "Es un avión pequeño: el equipaje de mano grande a veces se manda a bodega en la puerta.",
+        "Documente la maleta hasta San José para no tener que recogerla en París."
+      ]
+    },
+    {
+      "id": "conexion-cdg-regreso",
+      "type": "connection",
+      "leg": "regreso",
+      "title": "Conexión en París",
+      "subtitle": "1 h 15 min. Aquí pasa migración de salida.",
+      "start": "2026-12-09T12:10:00+01:00",
+      "startTz": "Europe/Paris",
+      "end": "2026-12-09T13:25:00+01:00",
+      "endTz": "Europe/Paris",
+      "places": [
+        "CDG"
+      ],
+      "tips": [
+        "La conexión es corta: vaya directo a la puerta del AF588.",
+        "Aquí pasa migración de salida de Europa. Tenga el pasaporte a mano.",
+        "Siga los letreros de “Correspondances / Connecting flights” y revise la puerta en las pantallas."
+      ]
+    },
+    {
+      "id": "af588",
+      "type": "flight",
+      "leg": "regreso",
+      "title": "Vuelo París → San José",
+      "flight": "AF588",
+      "airline": "Air France",
+      "aircraft": "Airbus A350-900",
+      "cabin": "Económica",
+      "duration": "11 h 50 min",
+      "from": "CDG",
+      "to": "SJO",
+      "start": "2026-12-09T13:25:00+01:00",
+      "startTz": "Europe/Paris",
+      "end": "2026-12-09T18:15:00-06:00",
+      "endTz": "America/Costa_Rica",
+      "places": [
+        "CDG",
+        "SJO"
+      ],
+      "tips": [
+        "Llega el mismo día, 9 de diciembre, a las 18:15 hora de Costa Rica.",
+        "Al aterrizar, vuelva a poner el reloj en hora de Costa Rica (7 horas menos)."
+      ]
+    },
+    {
+      "id": "traslado-chamartin",
+      "type": "transfer",
+      "title": "Del Airbnb a Chamartín",
+      "subtitle": "Uber o metro, salga a las 9:30",
+      "start": "2026-11-29T09:30:00+01:00",
+      "startTz": "Europe/Madrid",
+      "end": "2026-11-29T10:05:00+01:00",
+      "endTz": "Europe/Madrid",
+      "suggested": true,
+      "places": [
+        "AIRBNB-MADRID-1",
+        "CHAMARTIN"
+      ],
+      "transport": {
+        "to": "CHAMARTIN",
+        "summary": "Lo más tranquilo es Uber: unos 25 minutos un domingo por la mañana. Llegue a la estación unos 25 minutos antes del tren.",
+        "car": [
+          "Pida el Uber o el taxi a las 9:30 desde la puerta del Airbnb.",
+          "Diga “Estación de Chamartín, entrada de trenes Avant/AVE”."
+        ],
+        "transit": [
+          "Camine unos 6 minutos al Metro Oporto.",
+          "Línea 6 (gris) dirección Laguna / Moncloa hasta Nuevos Ministerios (13 paradas).",
+          "Cambie a la línea 10 (azul oscuro) dirección Hospital Infanta Sofía y bájese en Chamartín (4 paradas).",
+          "Siga los letreros de “Renfe / Trenes” dentro de la estación."
+        ],
+        "transitTime": "Unos 50 minutos: salga a las 9:15 si va en metro"
+      },
+      "tips": [
+        "En la estación hay control de equipaje (como en el aeropuerto) antes de bajar al andén.",
+        "El número de vía sale en las pantallas unos 15–20 minutos antes. Busque el tren 34809 a Segovia."
+      ]
+    },
+    {
+      "id": "tren-34809",
+      "type": "train",
+      "title": "Tren Madrid → Segovia (ida)",
+      "train": "34809",
+      "operator": "Renfe Avant",
+      "cabin": "2ª clase",
+      "duration": "26 min",
+      "from": "Chamartín",
+      "to": "Segovia-Guiomar",
+      "start": "2026-11-29T10:30:00+01:00",
+      "startTz": "Europe/Madrid",
+      "end": "2026-11-29T10:56:00+01:00",
+      "endTz": "Europe/Madrid",
+      "places": [
+        "CHAMARTIN",
+        "SEGOVIA-GUIOMAR"
+      ],
+      "links": [
+        {
+          "label": "Abrir Omio",
+          "href": "https://www.omio.com/app/your-bookings",
+          "sub": "Boletos, vagón y asientos de ida y vuelta (2 pasajeros)"
+        }
+      ],
+      "tips": [
+        "Los boletos, el vagón y los asientos están en la app de Omio. Tenga el código QR listo antes del control.",
+        "Siéntese en los asientos asignados. Es un tren rápido y el viaje dura menos de media hora.",
+        "El boleto es ida y vuelta. El regreso es a las 17:21 desde Segovia-Guiomar."
+      ]
+    },
+    {
+      "id": "traslado-segovia",
+      "type": "transfer",
+      "title": "De la estación al Acueducto",
+      "subtitle": "Bus 11 o taxi, unos 15–20 min",
+      "start": "2026-11-29T10:56:00+01:00",
+      "startTz": "Europe/Madrid",
+      "end": "2026-11-29T11:25:00+01:00",
+      "endTz": "Europe/Madrid",
+      "suggested": true,
+      "places": [
+        "SEGOVIA-GUIOMAR",
+        "SEGOVIA-ACUEDUCTO"
+      ],
+      "transport": {
+        "to": "SEGOVIA-ACUEDUCTO",
+        "summary": "La estación queda a las afueras, a unos 5 km del centro.",
+        "car": [
+          "Hay taxis a la salida de la estación: unos 10–15 minutos hasta el Acueducto.",
+          "Uber casi no funciona en Segovia. Mejor taxi o bus."
+        ],
+        "transit": [
+          "Al salir de la estación, tome el bus urbano línea 11 (dirección Acueducto). Suele estar esperando la llegada de los trenes.",
+          "Pague al conductor, unos 2,25 €.",
+          "Bájese en la última parada, frente al Acueducto (unos 15–20 min)."
+        ],
+        "transitTime": "Unos 20 minutos",
+        "noUber": true
+      },
+      "tips": [
+        "Para volver, el bus 11 sale del Acueducto hacia la estación. Tómelo a más tardar a las 16:30."
+      ]
+    },
+    {
+      "id": "visita-segovia",
+      "type": "visit",
+      "title": "Paseo por Segovia",
+      "subtitle": "Hasta las 16:15 · tren de regreso a las 17:21",
+      "start": "2026-11-29T11:30:00+01:00",
+      "startTz": "Europe/Madrid",
+      "end": "2026-11-29T16:15:00+01:00",
+      "endTz": "Europe/Madrid",
+      "suggested": true,
+      "places": [
+        "SEGOVIA-ACUEDUCTO"
+      ],
+      "sights": [
+        {
+          "name": "Acueducto romano",
+          "desc": "Construido hace casi 2000 años sin cemento. Suba las escaleras del lado izquierdo para verlo desde arriba.",
+          "maps": "Acueducto de Segovia"
+        },
+        {
+          "name": "Calle Real",
+          "desc": "Calle peatonal que sube del Acueducto a la Plaza Mayor (unos 15 min caminando, de subida suave).",
+          "maps": "Calle Cervantes, Segovia"
+        },
+        {
+          "name": "Plaza Mayor y Catedral",
+          "desc": "La catedral gótica, “la dama de las catedrales”. Se puede entrar con boleto.",
+          "maps": "Catedral de Segovia"
+        },
+        {
+          "name": "Alcázar",
+          "desc": "El castillo que inspiró al de Disney, en la punta de la ciudad. Vale la pena entrar y subir a la torre si tienen energía.",
+          "maps": "Alcázar de Segovia"
+        },
+        {
+          "name": "Almuerzo: cochinillo",
+          "desc": "El plato típico es el cochinillo asado. Mesón de Cándido, al pie del Acueducto, es el más famoso. Conviene reservar en domingo.",
+          "maps": "Mesón de Cándido, Segovia"
+        }
+      ],
+      "tips": [
+        "Lleve zapatos cómodos: hay subidas y piso de piedra.",
+        "En noviembre hace frío en Segovia (puede estar cerca de 0 °C en la mañana). Lleve abrigo, gorro y guantes.",
+        "A las 16:15 vaya hacia el Acueducto para tomar el bus a la estación."
+      ]
+    },
+    {
+      "id": "traslado-segovia-regreso",
+      "type": "transfer",
+      "title": "Del Acueducto a la estación",
+      "subtitle": "Bus 11 o taxi, unos 20 min",
+      "start": "2026-11-29T16:15:00+01:00",
+      "startTz": "Europe/Madrid",
+      "end": "2026-11-29T16:55:00+01:00",
+      "endTz": "Europe/Madrid",
+      "suggested": true,
+      "places": [
+        "SEGOVIA-ACUEDUCTO",
+        "SEGOVIA-GUIOMAR"
+      ],
+      "transport": {
+        "to": "SEGOVIA-GUIOMAR",
+        "noUber": true,
+        "summary": "Esté en la estación unos 25 minutos antes del tren (a las 16:55). Hay control de equipaje.",
+        "car": [
+          "Taxi: hay parada junto al Acueducto (Plaza del Azoguejo). Diga “Estación del AVE, Guiomar”. Son unos 10–15 minutos."
+        ],
+        "transit": [
+          "Tome el bus urbano línea 11 en la parada del Acueducto, en dirección “Estación AVE / Guiomar”.",
+          "Pague al conductor, unos 2,25 €.",
+          "Bájese en la última parada, la estación (unos 15–20 min)."
+        ],
+        "transitTime": "Unos 20 minutos"
+      },
+      "tips": [
+        "Si el bus se ve muy lleno o va tarde, tome un taxi: no vale la pena arriesgar el tren."
+      ]
+    },
+    {
+      "id": "tren-08168",
+      "type": "train",
+      "title": "Tren Segovia → Madrid (regreso)",
+      "train": "08168",
+      "operator": "Renfe Avant",
+      "cabin": "2ª clase",
+      "duration": "28 min",
+      "from": "Segovia-Guiomar",
+      "to": "Chamartín",
+      "start": "2026-11-29T17:21:00+01:00",
+      "startTz": "Europe/Madrid",
+      "end": "2026-11-29T17:49:00+01:00",
+      "endTz": "Europe/Madrid",
+      "places": [
+        "SEGOVIA-GUIOMAR",
+        "CHAMARTIN"
+      ],
+      "links": [
+        {
+          "label": "Abrir Omio",
+          "href": "https://www.omio.com/app/your-bookings",
+          "sub": "Boletos, vagón y asientos de ida y vuelta (2 pasajeros)"
+        }
+      ],
+      "tips": [
+        "Los asientos son distintos a los de la ida. Revíselos en Omio.",
+        "Busque en las pantallas el tren 08168 a Madrid Chamartín."
+      ]
+    },
+    {
+      "id": "traslado-chamartin-airbnb",
+      "type": "transfer",
+      "title": "De Chamartín al Airbnb",
+      "subtitle": "Uber o metro",
+      "start": "2026-11-29T17:49:00+01:00",
+      "startTz": "Europe/Madrid",
+      "end": "2026-11-29T18:30:00+01:00",
+      "endTz": "Europe/Madrid",
+      "suggested": true,
+      "places": [
+        "CHAMARTIN",
+        "AIRBNB-MADRID-1"
+      ],
+      "transport": {
+        "to": "AIRBNB-MADRID-1",
+        "summary": "Uber o taxi: unos 25–30 minutos.",
+        "car": [
+          "Siga los letreros de “Taxi” o “VTC / Uber” al salir de la estación."
+        ],
+        "transit": [
+          "En la estación, siga los letreros de Metro hasta Chamartín.",
+          "Línea 10 (azul oscuro) dirección Puerta del Sur hasta Nuevos Ministerios (4 paradas).",
+          "Cambie a la línea 6 (gris) dirección Cuatro Caminos / Moncloa y bájese en Oporto (13 paradas).",
+          "Desde Oporto camine unos 6 minutos hasta el Airbnb."
+        ],
+        "transitTime": "Unos 50 minutos"
+      },
+      "tips": []
+    },
+    {
+      "id": "traslado-airbnb-mad",
+      "type": "transfer",
+      "title": "Del Airbnb al aeropuerto",
+      "subtitle": "Uber o taxi. El metro todavía está cerrado.",
+      "start": "2026-11-30T03:45:00+01:00",
+      "startTz": "Europe/Madrid",
+      "end": "2026-11-30T04:15:00+01:00",
+      "endTz": "Europe/Madrid",
+      "suggested": true,
+      "places": [
+        "AIRBNB-MADRID-1",
+        "MAD"
+      ],
+      "transport": {
+        "to": "MAD",
+        "summary": "A esta hora el metro está cerrado (abre a las 6:00). Vaya en Uber o taxi: unos 25–30 minutos de noche.",
+        "car": [
+          "Recomendado: la noche anterior, en la app de Uber, use “Programar” para pedir el viaje a las 3:45.",
+          "Destino: Terminal 2 (T2), salidas. Confírmelo en la tarjeta de embarque.",
+          "Taxi con taxímetro y tarifa nocturna: calcule unos 35–45 €."
+        ]
+      },
+      "tips": [
+        "Deje todo listo y las maletas cerradas la noche anterior."
+      ]
+    },
+    {
+      "id": "llegada-mad-bru",
+      "type": "airport",
+      "title": "Llegar al aeropuerto",
+      "subtitle": "Madrid-Barajas, Terminal 2",
+      "start": "2026-11-30T04:15:00+01:00",
+      "startTz": "Europe/Madrid",
+      "end": "2026-11-30T06:25:00+01:00",
+      "endTz": "Europe/Madrid",
+      "places": [
+        "MAD"
+      ],
+      "tips": [
+        "Brussels Airlines suele operar en la Terminal 2. Si la tarjeta de embarque dice otra, hay bus gratis entre terminales.",
+        "Haga el check-in en línea el día anterior y tenga la tarjeta de embarque en el teléfono.",
+        "Es un vuelo dentro de Europa (Schengen): no hay migración, pero lleve el pasaporte. Lo piden al abordar."
+      ]
+    },
+    {
+      "id": "vuelo-mad-bru",
+      "type": "flight",
+      "title": "Vuelo Madrid → Bruselas",
+      "airline": "Brussels Airlines",
+      "cabin": "Economy Basic",
+      "duration": "2 h 25 min",
+      "from": "MAD",
+      "to": "BRU",
+      "start": "2026-11-30T06:25:00+01:00",
+      "startTz": "Europe/Madrid",
+      "end": "2026-11-30T08:50:00+01:00",
+      "endTz": "Europe/Brussels",
+      "places": [
+        "MAD",
+        "BRU"
+      ],
+      "links": [
+        {
+          "label": "Abrir Brussels Airlines",
+          "href": "https://www.brusselsairlines.com/",
+          "sub": "Check-in, tarjeta de embarque y equipaje"
+        }
+      ],
+      "tips": [
+        "Tarifa Economy Basic: incluye SOLO un artículo personal pequeño (máx. 40 × 30 × 15 cm, como un bolso o mochila pequeña) que va debajo del asiento. La maleta de mano y la maleta documentada se pagan aparte. Revise en la reserva si ya se agregaron; si no, agréguelas antes en línea, que en el aeropuerto sale más caro.",
+        "Vuelo directo. Bélgica tiene la misma hora que España.",
+        "Es un vuelo dentro de Europa (Schengen): no hay migración, pero lleve el pasaporte. Lo piden al abordar."
+      ]
+    },
+    {
+      "id": "traslado-bru-airbnb",
+      "type": "transfer",
+      "title": "Del aeropuerto al Airbnb",
+      "subtitle": "Tren a Bruxelles-Midi + 7 min a pie",
+      "start": "2026-11-30T08:50:00+01:00",
+      "startTz": "Europe/Brussels",
+      "end": "2026-11-30T09:50:00+01:00",
+      "endTz": "Europe/Brussels",
+      "suggested": true,
+      "places": [
+        "BRU",
+        "BRU-MIDI",
+        "AIRBNB-BRU-1"
+      ],
+      "transport": {
+        "to": "AIRBNB-BRU-1",
+        "summary": "El tren sale desde debajo del aeropuerto y deja a 7 minutos a pie del Airbnb.",
+        "car": [
+          "Uber funciona en Bruselas: unos 25–35 min hasta el Airbnb.",
+          "Taxi oficial: fila a la salida de llegadas. Es caro, calcule unos 45–55 €."
+        ],
+        "transit": [
+          "Siga los letreros de “Train / Trein” hasta el nivel -1 del aeropuerto.",
+          "Compre el boleto a “Bruxelles-Midi / Brussel-Zuid” en las máquinas amarillas o en la app SNCB: unos 10–11 € por persona (incluye el recargo del aeropuerto).",
+          "Tome un tren que pare en Bruxelles-Midi (casi todos pasan por Central y Midi). Revise la pantalla.",
+          "Bájese en Bruxelles-Midi (unos 25 min).",
+          "Camine unos 7 minutos (500 m) hasta Rue de Mérode 191."
+        ],
+        "transitTime": "Unos 35 minutos en total"
+      },
+      "tips": [
+        "El check-in es a las 16:00 y llegan cerca de las 10:00. Pregúntele a Maria De Lourdes por la app si pueden dejar las maletas antes.",
+        "Si no se puede, en la estación Bruxelles-Midi hay casilleros para maletas (consigna)."
+      ]
+    },
+    {
+      "id": "traslado-airbnb-bru",
+      "type": "transfer",
+      "title": "Del Airbnb al aeropuerto de Bruselas",
+      "subtitle": "Uber, o 7 min a pie + tren desde Midi",
+      "start": "2026-12-05T06:30:00+01:00",
+      "startTz": "Europe/Brussels",
+      "end": "2026-12-05T07:20:00+01:00",
+      "endTz": "Europe/Brussels",
+      "suggested": true,
+      "places": [
+        "AIRBNB-BRU-1",
+        "BRU-MIDI",
+        "BRU"
+      ],
+      "transport": {
+        "to": "BRU",
+        "summary": "Llegue al aeropuerto unas 2 horas antes del vuelo (a las 7:20). Es sábado temprano: hay menos trenes.",
+        "car": [
+          "Lo más cómodo: programe un Uber la noche anterior para las 6:30. Son unos 25–35 min."
+        ],
+        "transit": [
+          "Camine unos 7 minutos hasta la estación Bruxelles-Midi.",
+          "Compre el boleto a “Brussels Airport – Zaventem” (unos 10–11 €).",
+          "Tome el tren que diga “Brussels Airport” en la pantalla (unos 25 min)."
+        ],
+        "transitTime": "Unos 35 minutos en total"
+      },
+      "tips": []
+    },
+    {
+      "id": "llegada-bru",
+      "type": "airport",
+      "title": "Llegar al aeropuerto",
+      "subtitle": "Aeropuerto de Bruselas (BRU)",
+      "start": "2026-12-05T07:20:00+01:00",
+      "startTz": "Europe/Brussels",
+      "end": "2026-12-05T09:20:00+01:00",
+      "endTz": "Europe/Brussels",
+      "places": [
+        "BRU"
+      ],
+      "tips": [
+        "Haga el check-in en línea el día anterior.",
+        "El control de seguridad de Bruselas puede tener filas largas en la mañana.",
+        "Es un vuelo dentro de Europa (Schengen): no hay migración, pero lleve el pasaporte. Lo piden al abordar."
+      ]
+    },
+    {
+      "id": "vuelo-bru-mad",
+      "type": "flight",
+      "title": "Vuelo Bruselas → Madrid",
+      "airline": "Brussels Airlines",
+      "cabin": "Economy Basic",
+      "duration": "2 h 25 min",
+      "from": "BRU",
+      "to": "MAD",
+      "start": "2026-12-05T09:20:00+01:00",
+      "startTz": "Europe/Brussels",
+      "end": "2026-12-05T11:45:00+01:00",
+      "endTz": "Europe/Madrid",
+      "places": [
+        "BRU",
+        "MAD"
+      ],
+      "links": [
+        {
+          "label": "Abrir Brussels Airlines",
+          "href": "https://www.brusselsairlines.com/",
+          "sub": "Check-in, tarjeta de embarque y equipaje"
+        }
+      ],
+      "tips": [
+        "Tarifa Economy Basic: incluye SOLO un artículo personal pequeño (máx. 40 × 30 × 15 cm, como un bolso o mochila pequeña) que va debajo del asiento. La maleta de mano y la maleta documentada se pagan aparte. Revise en la reserva si ya se agregaron; si no, agréguelas antes en línea, que en el aeropuerto sale más caro.",
+        "Vuelo directo. Llega a Madrid-Barajas, normalmente a la Terminal 2.",
+        "Llega a Madrid-Barajas, normalmente a la Terminal 2. De ahí al nuevo Airbnb en Fuencarral son unos 20 minutos en Uber."
+      ]
+    },
+    {
+      "id": "bru-lunes-ida",
+      "type": "transfer",
+      "title": "Del Airbnb a la Grand-Place",
+      "subtitle": "Tranvía 3 o 4 desde Gare du Midi",
+      "suggested": true,
+      "start": "2026-11-30T10:30:00+01:00",
+      "startTz": "Europe/Brussels",
+      "end": "2026-11-30T11:00:00+01:00",
+      "endTz": "Europe/Brussels",
+      "places": [
+        "AIRBNB-BRU-1",
+        "BRU-GRANDPLACE"
+      ],
+      "transport": {
+        "to": "BRU-GRANDPLACE",
+        "summary": "Son unos 10 minutos en tranvía subterráneo, o 25 minutos caminando.",
+        "car": [
+          "Uber: unos 10–15 minutos hasta la Grand-Place."
+        ],
+        "transit": [
+          "Camine unos 7 minutos hasta la estación Bruxelles-Midi / Gare du Midi y baje a los andenes de tranvía subterráneo (premetro).",
+          "Tome el tranvía 3 o 4 dirección Gare du Nord / Esplanade.",
+          "Pague tocando el lector con tarjeta bancaria sin contacto (o con el teléfono), unos 2,60 € por persona. Cada persona paga con su propia tarjeta.",
+          "Bájese en Bourse / Beurs (3 paradas).",
+          "Camine unos 3 minutos hasta la Grand-Place."
+        ],
+        "transitTime": "Unos 20 minutos en total"
+      },
+      "tips": [
+        "Si no pudieron dejar las maletas en el Airbnb, déjelas en los casilleros de la estación Bruxelles-Midi antes de salir."
+      ]
+    },
+    {
+      "id": "bru-lunes-centro",
+      "type": "visit",
+      "title": "Paseo por el centro de Bruselas",
+      "subtitle": "Grand-Place, Manneken Pis, galerías y almuerzo",
+      "suggested": true,
+      "start": "2026-11-30T11:00:00+01:00",
+      "startTz": "Europe/Brussels",
+      "end": "2026-11-30T15:15:00+01:00",
+      "endTz": "Europe/Brussels",
+      "places": [
+        "BRU-GRANDPLACE"
+      ],
+      "sights": [
+        {
+          "name": "Grand-Place",
+          "desc": "La plaza más bonita de Bruselas, patrimonio de la UNESCO, rodeada de casas gremiales doradas y el Ayuntamiento gótico. En estas fechas tiene el gran árbol de Navidad.",
+          "maps": "Grand-Place, Bruxelles"
+        },
+        {
+          "name": "Manneken Pis",
+          "desc": "La famosa estatuilla del niño, a 5 minutos caminando. Es pequeñita (unos 60 cm). Muchas veces está vestido con algún traje.",
+          "maps": "Manneken Pis, Bruxelles"
+        },
+        {
+          "name": "Galeries Royales Saint-Hubert",
+          "desc": "Galería cubierta del siglo XIX con tiendas de chocolate (Neuhaus abrió aquí su primera tienda). Ideal si hace frío o llueve.",
+          "maps": "Galeries Royales Saint-Hubert, Bruxelles"
+        },
+        {
+          "name": "Mont des Arts",
+          "desc": "Jardín en escalones con una de las mejores vistas del centro. Queda a unos 10 minutos de la Grand-Place.",
+          "maps": "Mont des Arts, Bruxelles"
+        },
+        {
+          "name": "Catedral de San Miguel y Santa Gúdula",
+          "desc": "Catedral gótica de dos torres. La entrada general es gratis.",
+          "maps": "Cathédrale Saints-Michel-et-Gudule, Bruxelles"
+        },
+        {
+          "name": "Almuerzo: mejillones con papas fritas (moules-frites)",
+          "desc": "El plato típico. Evite los restaurantes de la Rue des Bouchers con meseros llamando en la calle: son caros y turísticos. Después, un waffle (gaufre) caliente.",
+          "maps": "moules frites near Grand-Place, Bruxelles"
+        }
+      ],
+      "tips": [
+        "Es lunes: muchos museos cierran, por eso este día es para caminar y ver la ciudad.",
+        "Se levantaron a las 3:00. Vayan con calma, que en la tarde hay descanso.",
+        "Hace frío en Bruselas a fin de noviembre (unos 3–8 °C) y llueve seguido. Lleve paraguas y abrigo.",
+        "Cuidado con los carteristas en la Grand-Place y alrededor del Manneken Pis."
+      ]
+    },
+    {
+      "id": "bru-lunes-vuelta",
+      "type": "transfer",
+      "title": "Vuelta al Airbnb a descansar",
+      "subtitle": "Tranvía o Uber",
+      "suggested": true,
+      "start": "2026-11-30T15:15:00+01:00",
+      "startTz": "Europe/Brussels",
+      "end": "2026-11-30T15:45:00+01:00",
+      "endTz": "Europe/Brussels",
+      "places": [
+        "BRU-GRANDPLACE",
+        "AIRBNB-BRU-1"
+      ],
+      "transport": {
+        "to": "AIRBNB-BRU-1",
+        "summary": "Vuelta al Airbnb: unos 10 minutos en tranvía o Uber.",
+        "car": [
+          "Uber: unos 10–15 minutos hasta Rue de Mérode 191."
+        ],
+        "transit": [
+          "Camine a la estación Bourse / Beurs (premetro).",
+          "Tome el tranvía 3 o 4 dirección Albert / Churchill y bájese en Gare du Midi (3 paradas).",
+          "Pague otra vez tocando el lector con la tarjeta.",
+          "Camine unos 7 minutos hasta el Airbnb."
+        ],
+        "transitTime": "Unos 20 minutos en total"
+      },
+      "tips": [
+        "El check-in es a las 16:00. Si llegan un poco antes, avísele a Maria De Lourdes por la app."
+      ]
+    },
+    {
+      "id": "bru-lunes-noche-ida",
+      "type": "transfer",
+      "title": "Al centro para el mercado de Navidad",
+      "subtitle": "Tranvía 3 o 4 desde Gare du Midi",
+      "suggested": true,
+      "start": "2026-11-30T18:00:00+01:00",
+      "startTz": "Europe/Brussels",
+      "end": "2026-11-30T18:30:00+01:00",
+      "endTz": "Europe/Brussels",
+      "places": [
+        "AIRBNB-BRU-1",
+        "BRU-GRANDPLACE"
+      ],
+      "transport": {
+        "to": "BRU-GRANDPLACE",
+        "summary": "Son unos 10 minutos en tranvía subterráneo, o 25 minutos caminando.",
+        "car": [
+          "Uber: unos 10–15 minutos hasta la Grand-Place."
+        ],
+        "transit": [
+          "Camine unos 7 minutos hasta la estación Bruxelles-Midi / Gare du Midi y baje a los andenes de tranvía subterráneo (premetro).",
+          "Tome el tranvía 3 o 4 dirección Gare du Nord / Esplanade.",
+          "Pague tocando el lector con tarjeta bancaria sin contacto (o con el teléfono), unos 2,60 € por persona. Cada persona paga con su propia tarjeta.",
+          "Bájese en Bourse / Beurs (3 paradas).",
+          "Camine unos 3 minutos hasta la Grand-Place."
+        ],
+        "transitTime": "Unos 20 minutos en total"
+      },
+      "tips": []
+    },
+    {
+      "id": "bru-lunes-navidad",
+      "type": "visit",
+      "title": "Mercado de Navidad y luces",
+      "subtitle": "Winter Wonders · abierto de 12:00 a 22:00",
+      "suggested": true,
+      "start": "2026-11-30T18:30:00+01:00",
+      "startTz": "Europe/Brussels",
+      "end": "2026-11-30T20:30:00+01:00",
+      "endTz": "Europe/Brussels",
+      "places": [
+        "BRU-GRANDPLACE"
+      ],
+      "sights": [
+        {
+          "name": "Espectáculo de luz y sonido en la Grand-Place",
+          "desc": "Al anochecer, la plaza se ilumina con música y el gran árbol de Navidad. El espectáculo se repite varias veces cada noche.",
+          "maps": "Grand-Place, Bruxelles"
+        },
+        {
+          "name": "Mercado de la Bourse y Place Sainte-Catherine",
+          "desc": "Puestos de madera con comida, vino caliente (vin chaud), chocolate y regalos. Caminando por el bulevar, de la Bourse hacia Sainte-Catherine.",
+          "maps": "Place Sainte-Catherine, Bruxelles"
+        },
+        {
+          "name": "Rueda de la fortuna del Marché aux Poissons",
+          "desc": "Vista de las luces de la ciudad desde arriba, junto a Sainte-Catherine.",
+          "maps": "Marché aux Poissons, Bruxelles"
+        }
+      ],
+      "tips": [
+        "Las fechas oficiales del mercado son del 27 de noviembre de 2026 al 3 de enero de 2027.",
+        "Muchos puestos aceptan tarjeta, pero lleve algo de efectivo en euros.",
+        "Abríguese bien: en la noche puede estar cerca de 0 °C."
+      ]
+    },
+    {
+      "id": "bru-lunes-noche-vuelta",
+      "type": "transfer",
+      "title": "Vuelta al Airbnb",
+      "subtitle": "Tranvía o Uber",
+      "suggested": true,
+      "start": "2026-11-30T20:30:00+01:00",
+      "startTz": "Europe/Brussels",
+      "end": "2026-11-30T21:00:00+01:00",
+      "endTz": "Europe/Brussels",
+      "places": [
+        "BRU-GRANDPLACE",
+        "AIRBNB-BRU-1"
+      ],
+      "transport": {
+        "to": "AIRBNB-BRU-1",
+        "summary": "Vuelta al Airbnb: unos 10 minutos en tranvía o Uber.",
+        "car": [
+          "Uber: unos 10–15 minutos hasta Rue de Mérode 191."
+        ],
+        "transit": [
+          "Camine a la estación Bourse / Beurs (premetro).",
+          "Tome el tranvía 3 o 4 dirección Albert / Churchill y bájese en Gare du Midi (3 paradas).",
+          "Pague otra vez tocando el lector con la tarjeta.",
+          "Camine unos 7 minutos hasta el Airbnb."
+        ],
+        "transitTime": "Unos 20 minutos en total"
+      },
+      "tips": [
+        "De noche, Uber es lo más cómodo."
+      ]
+    },
+    {
+      "id": "brujas-ida",
+      "type": "transfer",
+      "title": "Del Airbnb al punto de encuentro",
+      "subtitle": "Estar a las 8:15 frente a Bruxelles-Central",
+      "suggested": true,
+      "start": "2026-12-01T07:30:00+01:00",
+      "startTz": "Europe/Brussels",
+      "end": "2026-12-01T08:15:00+01:00",
+      "endTz": "Europe/Brussels",
+      "places": [
+        "AIRBNB-BRU-1",
+        "BRU-TOUR-MEETING"
+      ],
+      "transport": {
+        "to": "BRU-TOUR-MEETING",
+        "summary": "Hay que estar a las 8:15 (15 minutos antes) o pueden perder el cupo. Salga a las 7:30.",
+        "car": [
+          "Lo más fácil: Uber hasta “Carrefour de l'Europe” o la estación Bruxelles-Central, unos 10–15 minutos. Puede programarlo la noche anterior."
+        ],
+        "transit": [
+          "Camine unos 7 minutos hasta la estación Bruxelles-Midi.",
+          "Compre en la máquina SNCB o en la app un boleto a Bruxelles-Central.",
+          "Tome cualquier tren que pare en Bruxelles-Central (casi todos, cada pocos minutos). Es la segunda parada, unos 5 minutos.",
+          "Salga por la entrada principal de la estación. El punto de encuentro es justo afuera, en la plaza Carrefour de l'Europe."
+        ],
+        "transitTime": "Unos 25 minutos en total"
+      },
+      "tips": [
+        "Desayune antes de salir o lleve algo: el día es largo.",
+        "Lleve su boleto de GetYourGuide listo en el teléfono."
+      ]
+    },
+    {
+      "id": "brujas-bus-ida",
+      "type": "tour",
+      "title": "Bus a Brujas",
+      "subtitle": "Salida 8:30 · paseo panorámico por Bruselas en el camino",
+      "start": "2026-12-01T08:15:00+01:00",
+      "startTz": "Europe/Brussels",
+      "end": "2026-12-01T10:30:00+01:00",
+      "endTz": "Europe/Brussels",
+      "places": [
+        "BRU-TOUR-MEETING",
+        "BRUJAS"
+      ],
+      "links": [
+        {
+          "label": "Abrir GetYourGuide",
+          "href": "https://www.getyourguide.com/",
+          "sub": "Boleto, detalles de la reserva y contacto del tour"
+        }
+      ],
+      "tips": [
+        "Esté a las 8:15 justo afuera de la estación Bruxelles-Central (plaza Carrefour de l'Europe). El guía tendrá una identificación de Buendía Tours.",
+        "El tour sale a las 8:30. Primero hace un recorrido panorámico en bus por Bruselas (sin bajarse) y luego sigue a Brujas.",
+        "Guía en español. Las horas de este día son aproximadas: el guía confirma los horarios."
+      ]
+    },
+    {
+      "id": "brujas-visita",
+      "type": "visit",
+      "title": "Tiempo libre en Brujas",
+      "subtitle": "Unas 4 h 30 min · audioguía + paseo en bote (40 min)",
+      "start": "2026-12-01T10:30:00+01:00",
+      "startTz": "Europe/Brussels",
+      "end": "2026-12-01T16:30:00+01:00",
+      "endTz": "Europe/Brussels",
+      "places": [
+        "BRUJAS"
+      ],
+      "links": [
+        {
+          "label": "Abrir GetYourGuide",
+          "href": "https://www.getyourguide.com/",
+          "sub": "Boleto, detalles de la reserva y contacto del tour"
+        }
+      ],
+      "sights": [
+        {
+          "name": "Markt (Plaza Mayor) y el Campanario",
+          "desc": "El corazón de Brujas, con casas de colores y la torre del Belfort (83 m). Se puede subir, son 366 escalones.",
+          "maps": "Markt, Brugge"
+        },
+        {
+          "name": "Plaza Burg y Basílica de la Santa Sangre",
+          "desc": "A 2 minutos del Markt. La capilla guarda una reliquia muy venerada y la entrada es gratis.",
+          "maps": "Basiliek van het Heilig Bloed, Brugge"
+        },
+        {
+          "name": "Rozenhoedkaai",
+          "desc": "El rincón más fotografiado de Brujas: el canal con el campanario al fondo.",
+          "maps": "Rozenhoedkaai, Brugge"
+        },
+        {
+          "name": "Paseo en bote por los canales",
+          "desc": "Incluido en el tour, unos 30 minutos. Por eso a Brujas la llaman “la Venecia del norte”.",
+          "maps": "Rozenhoedkaai, Brugge"
+        },
+        {
+          "name": "Beaterio (Begijnhof) y Lago del Amor (Minnewater)",
+          "desc": "Un patio tranquilo de casitas blancas y, al lado, el lago con cisnes. Muy bonito para caminar despacio.",
+          "maps": "Begijnhof, Brugge"
+        },
+        {
+          "name": "Chocolate y almuerzo",
+          "desc": "Pruebe el chocolate belga (hay tiendas por todos lados) y la carbonade flamande, un estofado de res a la cerveza. En el Markt los restaurantes son más caros.",
+          "maps": "chocolate shop Brugge"
+        }
+      ],
+      "tips": [
+        "Su reserva es la opción “a su ritmo, con audioguía + bote”. Recorren Brujas por su cuenta con la audioguía, y el paseo en bote de 40 minutos está incluido.",
+        "La visita guiada a pie por Brujas (1 h 30 min) es opcional y se paga aparte. No está en su reserva.",
+        "Antes del viaje, descargue la audioguía. Lleve audífonos y el teléfono cargado (mejor con una batería externa).",
+        "Anote bien la hora y el lugar donde los recoge el bus para volver. Si no llegan a tiempo, el bus no espera.",
+        "En invierno el paseo en bote puede cancelarse por hielo, viento o lluvia fuerte. Si pasa, pregúntele al guía.",
+        "Abríguese bien: Brujas está cerca del mar y hace viento frío. Lleve paraguas y zapatos cómodos (piso de adoquines)."
+      ]
+    },
+    {
+      "id": "brujas-bus-vuelta",
+      "type": "tour",
+      "title": "Bus de regreso a Bruselas",
+      "subtitle": "Unas 2 h · termina en Boulevard Pachéco",
+      "start": "2026-12-01T16:30:00+01:00",
+      "startTz": "Europe/Brussels",
+      "end": "2026-12-01T18:30:00+01:00",
+      "endTz": "Europe/Brussels",
+      "places": [
+        "BRUJAS",
+        "BRU-TOUR-DROPOFF"
+      ],
+      "links": [
+        {
+          "label": "Abrir GetYourGuide",
+          "href": "https://www.getyourguide.com/",
+          "sub": "Boleto, detalles de la reserva y contacto del tour"
+        }
+      ],
+      "tips": [
+        "El bus los deja en Boulevard Pachéco, no en el punto de salida. Queda a unos 12 minutos caminando de Bruxelles-Central.",
+        "Buen momento para descansar."
+      ]
+    },
+    {
+      "id": "brujas-vuelta",
+      "type": "transfer",
+      "title": "Del tour al Airbnb",
+      "subtitle": "Uber recomendado",
+      "suggested": true,
+      "start": "2026-12-01T18:30:00+01:00",
+      "startTz": "Europe/Brussels",
+      "end": "2026-12-01T19:15:00+01:00",
+      "endTz": "Europe/Brussels",
+      "places": [
+        "BRU-TOUR-DROPOFF",
+        "AIRBNB-BRU-1"
+      ],
+      "transport": {
+        "to": "AIRBNB-BRU-1",
+        "summary": "Después de un día largo, lo más cómodo es Uber desde Boulevard Pachéco: unos 15 minutos.",
+        "car": [
+          "Uber: unos 15 minutos hasta Rue de Mérode 191."
+        ],
+        "transit": [
+          "Camine unos 12 minutos hasta la estación Bruxelles-Central.",
+          "Compre un boleto a Bruxelles-Midi y tome cualquier tren (unos 5 min).",
+          "Desde Midi camine unos 7 minutos hasta el Airbnb."
+        ],
+        "transitTime": "Unos 30 minutos"
+      },
+      "tips": []
+    },
+    {
+      "id": "ams-ida",
+      "type": "transfer",
+      "title": "Del Airbnb al punto de encuentro",
+      "subtitle": "Estar a las 7:50 frente al Hotel Hilton",
+      "suggested": true,
+      "start": "2026-12-02T07:10:00+01:00",
+      "startTz": "Europe/Brussels",
+      "end": "2026-12-02T07:50:00+01:00",
+      "endTz": "Europe/Brussels",
+      "places": [
+        "AIRBNB-BRU-1",
+        "BRU-HILTON"
+      ],
+      "transport": {
+        "to": "BRU-HILTON",
+        "summary": "Hay que estar a las 7:50 (10 minutos antes) para no perder el cupo. Salga a las 7:10.",
+        "car": [
+          "Lo más fácil: Uber a “Hilton Brussels Grand Place”, unos 10–15 minutos. Puede programarlo la noche anterior."
+        ],
+        "transit": [
+          "Camine unos 7 minutos hasta la estación Bruxelles-Midi.",
+          "Compre en la máquina SNCB o en la app un boleto a Bruxelles-Central.",
+          "Tome cualquier tren que pare en Bruxelles-Central (unos 5 minutos).",
+          "Salga por la entrada principal. El Hotel Hilton está justo enfrente, en la plaza Carrefour de l'Europe."
+        ],
+        "transitTime": "Unos 25 minutos en total"
+      },
+      "tips": [
+        "Es el mismo lugar que la excursión a Brujas, pero esta vez frente al Hotel Hilton.",
+        "Lleve el pasaporte: van a otro país (Países Bajos)."
+      ]
+    },
+    {
+      "id": "ams-bus-ida",
+      "type": "tour",
+      "title": "Bus a Ámsterdam",
+      "subtitle": "Salida 8:00 · unas 3 h",
+      "start": "2026-12-02T07:50:00+01:00",
+      "startTz": "Europe/Brussels",
+      "end": "2026-12-02T11:15:00+01:00",
+      "endTz": "Europe/Amsterdam",
+      "places": [
+        "BRU-HILTON",
+        "AMSTERDAM"
+      ],
+      "links": [
+        {
+          "label": "Abrir GetYourGuide",
+          "href": "https://www.getyourguide.com/",
+          "sub": "Boleto, código de reserva y contacto del tour"
+        }
+      ],
+      "tips": [
+        "El guía estará justo afuera de la estación Central, frente al Hotel Hilton, con una identificación de Buendía Tours.",
+        "Guía en español. Las horas de este día son aproximadas: el guía confirma los horarios.",
+        "Países Bajos tiene la misma hora que Bélgica. Es dentro de Europa (Schengen), así que no hay migración, pero lleve el pasaporte."
+      ]
+    },
+    {
+      "id": "ams-guiado",
+      "type": "visit",
+      "title": "Visita guiada y paseo en barco por los canales",
+      "subtitle": "Incluido · 1 hora con el guía",
+      "start": "2026-12-02T11:15:00+01:00",
+      "startTz": "Europe/Amsterdam",
+      "end": "2026-12-02T12:15:00+01:00",
+      "endTz": "Europe/Amsterdam",
+      "places": [
+        "AMSTERDAM"
+      ],
+      "links": [
+        {
+          "label": "Abrir GetYourGuide",
+          "href": "https://www.getyourguide.com/",
+          "sub": "Boleto, código de reserva y contacto del tour"
+        }
+      ],
+      "tips": [
+        "Los canales de Ámsterdam son patrimonio de la UNESCO. Desde el barco se ven las casas estrechas y torcidas típicas.",
+        "Al terminar, pregúntele al guía la hora y el lugar exacto de regreso al bus, y tómele foto si es posible."
+      ]
+    },
+    {
+      "id": "ams-libre",
+      "type": "visit",
+      "title": "Tiempo libre en Ámsterdam",
+      "subtitle": "Unas 3 h 30 min",
+      "start": "2026-12-02T12:15:00+01:00",
+      "startTz": "Europe/Amsterdam",
+      "end": "2026-12-02T15:45:00+01:00",
+      "endTz": "Europe/Amsterdam",
+      "places": [
+        "AMSTERDAM"
+      ],
+      "sights": [
+        {
+          "name": "Plaza Dam y Palacio Real",
+          "desc": "La plaza principal, con el Palacio Real y la Iglesia Nueva (Nieuwe Kerk). Buen punto de referencia para orientarse.",
+          "maps": "Dam Square, Amsterdam"
+        },
+        {
+          "name": "Begijnhof",
+          "desc": "Un patio escondido y silencioso con casitas antiguas, a 5 minutos de la plaza Spui. La entrada es gratis; hable bajito porque ahí vive gente.",
+          "maps": "Begijnhof, Amsterdam"
+        },
+        {
+          "name": "Mercado de flores (Bloemenmarkt)",
+          "desc": "Puestos flotantes sobre el canal Singel con tulipanes y bulbos. Si compra bulbos para llevar a Costa Rica, revise que tengan certificado de exportación.",
+          "maps": "Bloemenmarkt, Amsterdam"
+        },
+        {
+          "name": "Jordaan y las Nueve Calles",
+          "desc": "El barrio más bonito para caminar entre canales, puentecitos y tiendas pequeñas.",
+          "maps": "De 9 Straatjes, Amsterdam"
+        },
+        {
+          "name": "Casa de Ana Frank (por fuera)",
+          "desc": "Para entrar hay que comprar el boleto en línea con semanas de anticipación. Si no tienen, vale la pena verla por fuera en el canal Prinsengracht.",
+          "maps": "Anne Frank House, Amsterdam"
+        },
+        {
+          "name": "Para comer",
+          "desc": "Stroopwafel (galleta con caramelo) recién hecho, poffertjes (mini panqueques) y el famoso pie de manzana de Winkel 43, en el Jordaan.",
+          "maps": "Winkel 43, Amsterdam"
+        }
+      ],
+      "tips": [
+        "¡Cuidado con las bicicletas! Los carriles de bici son rojizos y las bicis van rápido: no camine por ellos y mire a ambos lados antes de cruzar.",
+        "Muchos lugares aceptan solo tarjeta, no efectivo.",
+        "Hace frío y viento cerca de los canales. Lleve gorro, guantes y paraguas.",
+        "Esté de vuelta en el punto del bus 10 minutos antes de la hora que diga el guía."
+      ]
+    },
+    {
+      "id": "ams-bus-vuelta",
+      "type": "tour",
+      "title": "Bus de regreso a Bruselas",
+      "subtitle": "Unas 3 h · termina frente al Hotel Hilton",
+      "start": "2026-12-02T15:45:00+01:00",
+      "startTz": "Europe/Amsterdam",
+      "end": "2026-12-02T20:00:00+01:00",
+      "endTz": "Europe/Brussels",
+      "places": [
+        "AMSTERDAM",
+        "BRU-HILTON"
+      ],
+      "links": [
+        {
+          "label": "Abrir GetYourGuide",
+          "href": "https://www.getyourguide.com/",
+          "sub": "Boleto, código de reserva y contacto del tour"
+        }
+      ],
+      "tips": [
+        "El regreso dura unas 3 horas, más una posible parada. El tour termina cerca de las 20:00 en el mismo lugar donde empezó.",
+        "Buen momento para descansar."
+      ]
+    },
+    {
+      "id": "ams-vuelta",
+      "type": "transfer",
+      "title": "Del tour al Airbnb",
+      "subtitle": "Uber recomendado",
+      "suggested": true,
+      "start": "2026-12-02T20:00:00+01:00",
+      "startTz": "Europe/Brussels",
+      "end": "2026-12-02T20:30:00+01:00",
+      "endTz": "Europe/Brussels",
+      "places": [
+        "BRU-HILTON",
+        "AIRBNB-BRU-1"
+      ],
+      "transport": {
+        "to": "AIRBNB-BRU-1",
+        "summary": "De noche y después de un día largo, lo más cómodo es Uber: unos 10–15 minutos.",
+        "car": [
+          "Uber: unos 10–15 minutos hasta Rue de Mérode 191."
+        ],
+        "transit": [
+          "Entre a la estación Bruxelles-Central, justo al lado, y compre un boleto a Bruxelles-Midi.",
+          "Tome cualquier tren a Bruxelles-Midi (unos 5 min).",
+          "Desde Midi camine unos 7 minutos hasta el Airbnb."
+        ],
+        "transitTime": "Unos 25 minutos"
+      },
+      "tips": []
+    },
+    {
+      "id": "lux-ida",
+      "type": "transfer",
+      "title": "Del Airbnb al punto de encuentro",
+      "subtitle": "Estar a las 7:50 frente al Hotel Hilton",
+      "suggested": true,
+      "start": "2026-12-03T07:10:00+01:00",
+      "startTz": "Europe/Brussels",
+      "end": "2026-12-03T07:50:00+01:00",
+      "endTz": "Europe/Brussels",
+      "places": [
+        "AIRBNB-BRU-1",
+        "BRU-HILTON"
+      ],
+      "transport": {
+        "to": "BRU-HILTON",
+        "summary": "Hay que estar a las 7:50 (10 minutos antes) para no perder el cupo. Salga a las 7:10.",
+        "car": [
+          "Lo más fácil: Uber a “Hilton Brussels Grand Place”, unos 10–15 minutos. Puede programarlo la noche anterior."
+        ],
+        "transit": [
+          "Camine unos 7 minutos hasta la estación Bruxelles-Midi.",
+          "Compre en la máquina SNCB o en la app un boleto a Bruxelles-Central.",
+          "Tome cualquier tren que pare en Bruxelles-Central (unos 5 minutos).",
+          "Salga por la entrada principal. El Hotel Hilton está justo enfrente, en la plaza Carrefour de l'Europe."
+        ],
+        "transitTime": "Unos 25 minutos en total"
+      },
+      "tips": [
+        "Mismo punto que la excursión a Ámsterdam: frente al Hotel Hilton, junto a la estación Central.",
+        "Lleve el pasaporte: hoy van a Luxemburgo."
+      ]
+    },
+    {
+      "id": "lux-bus-1",
+      "type": "tour",
+      "title": "Bus a Dinant",
+      "subtitle": "Salida 8:00 · unas 1 h 30 min",
+      "start": "2026-12-03T07:50:00+01:00",
+      "startTz": "Europe/Brussels",
+      "end": "2026-12-03T09:45:00+01:00",
+      "endTz": "Europe/Brussels",
+      "places": [
+        "BRU-HILTON",
+        "DINANT"
+      ],
+      "links": [
+        {
+          "label": "Abrir GetYourGuide",
+          "href": "https://www.getyourguide.com/",
+          "sub": "Boleto, código de reserva y contacto del tour"
+        }
+      ],
+      "tips": [
+        "El guía estará frente al Hotel Hilton, junto a la estación Central, con una identificación de Buendía Tours.",
+        "Guía en español. Las horas de este día son aproximadas: el guía confirma los horarios."
+      ]
+    },
+    {
+      "id": "lux-dinant",
+      "type": "visit",
+      "title": "Tiempo libre en Dinant",
+      "subtitle": "Unas 1 h 30 min",
+      "start": "2026-12-03T09:45:00+01:00",
+      "startTz": "Europe/Brussels",
+      "end": "2026-12-03T11:15:00+01:00",
+      "endTz": "Europe/Brussels",
+      "places": [
+        "DINANT"
+      ],
+      "sights": [
+        {
+          "name": "Colegiata de Nuestra Señora",
+          "desc": "La iglesia gótica con la cúpula en forma de cebolla, pegada a la roca. Es la foto típica de Dinant.",
+          "maps": "Collégiale Notre-Dame de Dinant"
+        },
+        {
+          "name": "Ciudadela",
+          "desc": "Fortaleza en lo alto del peñasco, con vista espectacular del río Mosa. Se sube en teleférico o por 408 escalones. Con 1 h 30 min alcanza solo para la vista, no para el museo completo.",
+          "maps": "Citadelle de Dinant"
+        },
+        {
+          "name": "Puente de los saxofones",
+          "desc": "Dinant es la ciudad natal de Adolphe Sax, el inventor del saxofón. El puente Charles de Gaulle está decorado con saxofones gigantes de colores.",
+          "maps": "Pont Charles de Gaulle, Dinant"
+        },
+        {
+          "name": "Couque de Dinant",
+          "desc": "Galleta de miel muy dura y típica, con dibujos en relieve. Se come en pedacitos pequeños. Buen recuerdo para llevar.",
+          "maps": "Maison Jacobs, Dinant"
+        }
+      ],
+      "tips": [
+        "Pregúntele al guía la hora exacta de regreso al bus.",
+        "Cerca del río hace frío y humedad. Abríguese bien."
+      ]
+    },
+    {
+      "id": "lux-bus-2",
+      "type": "tour",
+      "title": "Bus a Luxemburgo",
+      "subtitle": "Unas 1 h 30 min",
+      "start": "2026-12-03T11:15:00+01:00",
+      "startTz": "Europe/Brussels",
+      "end": "2026-12-03T13:00:00+01:00",
+      "endTz": "Europe/Luxembourg",
+      "places": [
+        "DINANT",
+        "LUXEMBURGO"
+      ],
+      "links": [
+        {
+          "label": "Abrir GetYourGuide",
+          "href": "https://www.getyourguide.com/",
+          "sub": "Boleto, código de reserva y contacto del tour"
+        }
+      ],
+      "tips": [
+        "Luxemburgo tiene la misma hora que Bélgica. Es dentro de Europa (Schengen), así que no hay migración, pero lleve el pasaporte."
+      ]
+    },
+    {
+      "id": "lux-guiado",
+      "type": "visit",
+      "title": "Visita guiada por Luxemburgo",
+      "subtitle": "Incluida · 1 hora con el guía",
+      "start": "2026-12-03T13:00:00+01:00",
+      "startTz": "Europe/Luxembourg",
+      "end": "2026-12-03T14:00:00+01:00",
+      "endTz": "Europe/Luxembourg",
+      "places": [
+        "LUXEMBURGO"
+      ],
+      "tips": [
+        "La ciudad vieja y sus fortificaciones son patrimonio de la UNESCO. Hay subidas y bajadas: zapatos cómodos.",
+        "Al terminar, pregúntele al guía la hora y el lugar exacto del bus, y tómele foto si es posible."
+      ]
+    },
+    {
+      "id": "lux-libre",
+      "type": "visit",
+      "title": "Tiempo libre en Luxemburgo",
+      "subtitle": "Unas 1 h 30 min · buen momento para almorzar",
+      "start": "2026-12-03T14:00:00+01:00",
+      "startTz": "Europe/Luxembourg",
+      "end": "2026-12-03T15:45:00+01:00",
+      "endTz": "Europe/Luxembourg",
+      "places": [
+        "LUXEMBURGO"
+      ],
+      "sights": [
+        {
+          "name": "Chemin de la Corniche",
+          "desc": "Paseo sobre las murallas al que llaman “el balcón más bonito de Europa”, con vista al barrio del Grund y el río abajo.",
+          "maps": "Chemin de la Corniche, Luxembourg"
+        },
+        {
+          "name": "Palacio Gran Ducal",
+          "desc": "La residencia oficial del Gran Duque, con guardia en la puerta. Está en la zona peatonal del centro.",
+          "maps": "Palais grand-ducal, Luxembourg"
+        },
+        {
+          "name": "Casamatas del Bock",
+          "desc": "Túneles excavados en la roca de la antigua fortaleza. Si no hay tiempo para entrar, la vista desde arriba del Bock vale la pena.",
+          "maps": "Casemates du Bock, Luxembourg"
+        },
+        {
+          "name": "Place d'Armes y mercado de Navidad",
+          "desc": "La plaza principal. En diciembre suele tener el mercado de Navidad (Winterlights) con puestos de comida y vino caliente.",
+          "maps": "Place d'Armes, Luxembourg"
+        },
+        {
+          "name": "Para comer",
+          "desc": "Gromperekichelcher (tortitas de papa fritas, típicas de los mercados de Navidad) y un chocolate caliente en la Place d'Armes.",
+          "maps": "Place d'Armes, Luxembourg"
+        }
+      ],
+      "tips": [
+        "Dato curioso: en Luxemburgo el transporte público (buses y tranvía) es gratis para todos.",
+        "Esté de vuelta en el punto del bus 10 minutos antes de la hora que diga el guía."
+      ]
+    },
+    {
+      "id": "lux-bus-3",
+      "type": "tour",
+      "title": "Bus de regreso a Bruselas",
+      "subtitle": "Unas 3 h · termina frente al Hotel Hilton",
+      "start": "2026-12-03T15:45:00+01:00",
+      "startTz": "Europe/Luxembourg",
+      "end": "2026-12-03T20:00:00+01:00",
+      "endTz": "Europe/Brussels",
+      "places": [
+        "LUXEMBURGO",
+        "BRU-HILTON"
+      ],
+      "links": [
+        {
+          "label": "Abrir GetYourGuide",
+          "href": "https://www.getyourguide.com/",
+          "sub": "Boleto, código de reserva y contacto del tour"
+        }
+      ],
+      "tips": [
+        "El regreso dura unas 3 horas, más una posible parada. El tour termina cerca de las 20:00 en Carrefour de l'Europe.",
+        "Buen momento para descansar."
+      ]
+    },
+    {
+      "id": "lux-vuelta",
+      "type": "transfer",
+      "title": "Del tour al Airbnb",
+      "subtitle": "Uber recomendado",
+      "suggested": true,
+      "start": "2026-12-03T20:00:00+01:00",
+      "startTz": "Europe/Brussels",
+      "end": "2026-12-03T20:30:00+01:00",
+      "endTz": "Europe/Brussels",
+      "places": [
+        "BRU-HILTON",
+        "AIRBNB-BRU-1"
+      ],
+      "transport": {
+        "to": "AIRBNB-BRU-1",
+        "summary": "De noche y después de un día largo, lo más cómodo es Uber: unos 10–15 minutos.",
+        "car": [
+          "Uber: unos 10–15 minutos hasta Rue de Mérode 191."
+        ],
+        "transit": [
+          "Entre a la estación Bruxelles-Central, justo al lado, y compre un boleto a Bruxelles-Midi.",
+          "Tome cualquier tren a Bruxelles-Midi (unos 5 min).",
+          "Desde Midi camine unos 7 minutos hasta el Airbnb."
+        ],
+        "transitTime": "Unos 25 minutos"
+      },
+      "tips": []
+    },
+    {
+      "id": "vie-desayuno",
+      "type": "visit",
+      "title": "Mañana tranquila y desayuno",
+      "subtitle": "Día libre: sin madrugar",
+      "suggested": true,
+      "start": "2026-12-04T08:30:00+01:00",
+      "startTz": "Europe/Brussels",
+      "end": "2026-12-04T10:15:00+01:00",
+      "endTz": "Europe/Brussels",
+      "places": [
+        "AIRBNB-BRU-1"
+      ],
+      "sights": [
+        {
+          "name": "Parvis de Saint-Gilles",
+          "desc": "Plaza del barrio con la iglesia de Saint-Gilles y cafés para desayunar, a unos 10 minutos caminando del Airbnb.",
+          "maps": "Parvis de Saint-Gilles, Bruxelles"
+        }
+      ],
+      "tips": [
+        "Después de tres días de madrugar, hoy toca descansar. Duerman un poco más.",
+        "Pida un café con un croissant o una tostada en una cafetería del barrio."
+      ]
+    },
+    {
+      "id": "vie-a-koekelberg",
+      "type": "transfer",
+      "title": "A la Basílica de Koekelberg",
+      "subtitle": "Uber o metro 2/6 hasta Simonis",
+      "suggested": true,
+      "start": "2026-12-04T10:15:00+01:00",
+      "startTz": "Europe/Brussels",
+      "end": "2026-12-04T10:45:00+01:00",
+      "endTz": "Europe/Brussels",
+      "places": [
+        "AIRBNB-BRU-1",
+        "KOEKELBERG"
+      ],
+      "transport": {
+        "to": "KOEKELBERG",
+        "summary": "Unos 15 minutos en Uber, o 30 minutos en metro.",
+        "car": [
+          "Uber: unos 15 minutos hasta la Basílica de Koekelberg."
+        ],
+        "transit": [
+          "Camine unos 7 minutos hasta Gare du Midi y baje al metro.",
+          "Tome la línea 2 o 6 en dirección Simonis.",
+          "Pague tocando el lector con la tarjeta sin contacto (unos 2,60 € por persona).",
+          "Bájese en Simonis (unas 7 paradas) y camine unos 10 minutos por el parque hasta la basílica."
+        ],
+        "transitTime": "Unos 30 minutos"
+      },
+      "tips": []
+    },
+    {
+      "id": "vie-koekelberg",
+      "type": "visit",
+      "title": "Basílica del Sagrado Corazón",
+      "subtitle": "Iglesia enorme + mirador con ascensor",
+      "start": "2026-12-04T10:45:00+01:00",
+      "startTz": "Europe/Brussels",
+      "end": "2026-12-04T12:30:00+01:00",
+      "endTz": "Europe/Brussels",
+      "places": [
+        "KOEKELBERG"
+      ],
+      "sights": [
+        {
+          "name": "Interior de la basílica",
+          "desc": "Una de las iglesias más grandes del mundo, de estilo art déco. Es muy tranquila y la entrada es gratis.",
+          "maps": "Basilique nationale du Sacré-Cœur de Koekelberg"
+        },
+        {
+          "name": "Mirador de la cúpula (Panorama)",
+          "desc": "Se sube en ascensor, sin escaleras, y se ve todo Bruselas, hasta el Atomium. Unos 8 € por persona. En invierno abre de 10:00 a 16:30 (último boleto 16:00) e incluye los pequeños museos.",
+          "maps": "Basilique de Koekelberg panorama"
+        },
+        {
+          "name": "Parque Elisabeth",
+          "desc": "Avenida con árboles frente a la basílica. Lindo para caminar un rato sin prisa.",
+          "maps": "Parc Elisabeth, Koekelberg"
+        }
+      ],
+      "tips": [
+        "Si hay misa, entre en silencio y siéntese atrás.",
+        "El mirador es accesible con ascensor, ideal para no cansarse."
+      ]
+    },
+    {
+      "id": "vie-a-sablon",
+      "type": "transfer",
+      "title": "Al barrio del Sablon",
+      "subtitle": "Uber, unos 15 min",
+      "suggested": true,
+      "start": "2026-12-04T12:30:00+01:00",
+      "startTz": "Europe/Brussels",
+      "end": "2026-12-04T13:00:00+01:00",
+      "endTz": "Europe/Brussels",
+      "places": [
+        "KOEKELBERG",
+        "SABLON"
+      ],
+      "transport": {
+        "to": "SABLON",
+        "summary": "Lo más cómodo es Uber: unos 15 minutos.",
+        "car": [
+          "Uber hasta “Place du Grand Sablon”."
+        ],
+        "transit": [
+          "Camine a la estación Simonis y tome la línea 2 o 6 hacia Gare du Midi / Louise.",
+          "Bájese en Porte de Namur o Louise y camine unos 10 minutos al Sablon. Es más fácil en Uber."
+        ],
+        "transitTime": "Unos 30 minutos"
+      },
+      "tips": []
+    },
+    {
+      "id": "vie-sablon",
+      "type": "visit",
+      "title": "Sablon: almuerzo, iglesia y chocolates",
+      "subtitle": "Paseo tranquilo y elegante",
+      "start": "2026-12-04T13:00:00+01:00",
+      "startTz": "Europe/Brussels",
+      "end": "2026-12-04T16:00:00+01:00",
+      "endTz": "Europe/Brussels",
+      "places": [
+        "SABLON"
+      ],
+      "sights": [
+        {
+          "name": "Iglesia de Nuestra Señora del Sablon",
+          "desc": "Una iglesia gótica muy bonita y tranquila, con vitrales altísimos. Es de las más lindas de Bruselas y la entrada es gratis.",
+          "maps": "Église Notre-Dame du Sablon, Bruxelles"
+        },
+        {
+          "name": "Jardín del Petit Sablon",
+          "desc": "Jardincito frente a la iglesia, con 48 estatuas de bronce de los antiguos oficios. Perfecto para sentarse un rato.",
+          "maps": "Square du Petit Sablon, Bruxelles"
+        },
+        {
+          "name": "Chocolaterías del Sablon",
+          "desc": "Aquí están las mejores: Pierre Marcolini y Wittamer, entre otras. Buen lugar para comprar chocolates para llevar a Costa Rica.",
+          "maps": "Pierre Marcolini, Place du Grand Sablon, Bruxelles"
+        },
+        {
+          "name": "Museo Magritte (opcional)",
+          "desc": "Si les gusta el arte: el museo del pintor surrealista René Magritte, a 5 minutos caminando. Los viernes abre de 10:00 a 17:00. Se recorre en 1–2 horas.",
+          "maps": "Musée Magritte Museum, Bruxelles"
+        },
+        {
+          "name": "Mont des Arts",
+          "desc": "Si no lo vieron el lunes, queda a unos 5 minutos: jardín con una linda vista del centro.",
+          "maps": "Mont des Arts, Bruxelles"
+        }
+      ],
+      "tips": [
+        "Almuerce en alguna brasserie del Sablon, en la plaza o en las calles de alrededor.",
+        "Los chocolates aguantan bien el viaje en la maleta si van en su caja y lejos del calor."
+      ]
+    },
+    {
+      "id": "vie-vuelta",
+      "type": "transfer",
+      "title": "Vuelta al Airbnb",
+      "subtitle": "Uber, unos 10 min",
+      "suggested": true,
+      "start": "2026-12-04T16:00:00+01:00",
+      "startTz": "Europe/Brussels",
+      "end": "2026-12-04T16:30:00+01:00",
+      "endTz": "Europe/Brussels",
+      "places": [
+        "SABLON",
+        "AIRBNB-BRU-1"
+      ],
+      "transport": {
+        "to": "AIRBNB-BRU-1",
+        "summary": "Uber: unos 10 minutos. También son unos 25 minutos caminando, de bajada.",
+        "car": [
+          "Uber hasta Rue de Mérode 191."
+        ],
+        "transit": [
+          "Camine hasta la estación Porte de Hal / Hallepoort (unos 15 min).",
+          "Tome el tranvía 3 o 4 hacia Gare du Midi (1–2 paradas).",
+          "Desde Midi camine unos 7 minutos hasta el Airbnb."
+        ],
+        "transitTime": "Unos 30 minutos"
+      },
+      "tips": []
+    },
+    {
+      "id": "vie-maletas",
+      "type": "hotel",
+      "title": "Preparar maletas y dormir temprano",
+      "subtitle": "Mañana salen a las 6:30",
+      "suggested": true,
+      "start": "2026-12-04T19:30:00+01:00",
+      "startTz": "Europe/Brussels",
+      "end": "2026-12-04T21:00:00+01:00",
+      "endTz": "Europe/Brussels",
+      "places": [
+        "AIRBNB-BRU-1"
+      ],
+      "hotel": "airbnb-bru-1",
+      "tips": [
+        "Recuerde: la tarifa Economy Basic de Brussels Airlines incluye solo un artículo personal pequeño (40 × 30 × 15 cm). Revise qué equipaje tienen pagado.",
+        "Haga el check-in en línea del vuelo de mañana en la app de Brussels Airlines.",
+        "Programe el Uber de las 6:30 para ir al aeropuerto.",
+        "Avísele a Maria De Lourdes que salen temprano y pregunte dónde dejar las llaves."
+      ]
+    },
+    {
+      "id": "mad2-llegada",
+      "type": "transfer",
+      "title": "Del aeropuerto al Airbnb",
+      "subtitle": "Uber (20 min) o metro 8 + 10",
+      "suggested": true,
+      "start": "2026-12-05T11:45:00+01:00",
+      "startTz": "Europe/Madrid",
+      "end": "2026-12-05T13:00:00+01:00",
+      "endTz": "Europe/Madrid",
+      "places": [
+        "MAD",
+        "AIRBNB-MADRID-2"
+      ],
+      "transport": {
+        "to": "AIRBNB-MADRID-2",
+        "summary": "El Airbnb queda en el norte de Madrid, cerca del aeropuerto. En Uber son unos 20 minutos.",
+        "car": [
+          "Uber: salga por llegadas de la Terminal 2 y siga los letreros “VTC / Uber”.",
+          "Taxi con taxímetro: calcule unos 25–30 €."
+        ],
+        "transit": [
+          "Siga los letreros de Metro hasta “Aeropuerto T1-T2-T3”.",
+          "Recargue la tarjeta Multi que usaron la primera vez (o compre una nueva por 2,50 €) con un sencillo + suplemento aeropuerto (unos 5 €).",
+          "Línea 8 (rosada) hasta Nuevos Ministerios (unos 15 min).",
+          "Cambie a la línea 10 (azul oscuro) dirección Hospital Infanta Sofía y bájese en Fuencarral (6 paradas).",
+          "Camine unos 5 minutos (380 m) hasta Calle de Caldas de Estrach, 6."
+        ],
+        "transitTime": "Unos 50 minutos en total"
+      },
+      "tips": [
+        "El check-in es a las 14:00 y llegan cerca de la 13:00. Pregúntele a Lin por la app si pueden dejar las maletas antes, o almuercen algo en el barrio."
+      ]
+    },
+    {
+      "id": "mad2-salida",
+      "type": "transfer",
+      "title": "Del Airbnb al aeropuerto",
+      "subtitle": "Uber, unos 20–25 min",
+      "suggested": true,
+      "start": "2026-12-09T06:55:00+01:00",
+      "startTz": "Europe/Madrid",
+      "end": "2026-12-09T07:30:00+01:00",
+      "endTz": "Europe/Madrid",
+      "places": [
+        "AIRBNB-MADRID-2",
+        "MAD"
+      ],
+      "transport": {
+        "to": "MAD",
+        "summary": "Hay que estar en el aeropuerto a las 7:30 (Terminal 2, Air France). Un miércoles a esa hora puede haber tráfico: salga a las 6:55.",
+        "car": [
+          "Recomendado: programe el Uber la noche anterior para las 6:55, destino Terminal 2 (T2) salidas.",
+          "Taxi con taxímetro: unos 25–30 €."
+        ],
+        "transit": [
+          "El metro abre a las 6:00. Camine 5 minutos a la estación Fuencarral.",
+          "Línea 10 dirección Puerta del Sur hasta Nuevos Ministerios (6 paradas).",
+          "Cambie a la línea 8 hasta Aeropuerto T1-T2-T3 (paga suplemento aeropuerto).",
+          "Con maletas grandes y el vuelo largo de regreso, mejor Uber."
+        ],
+        "transitTime": "Unos 50 minutos"
+      },
+      "tips": [
+        "Deje las maletas listas la noche anterior y revise que los pasaportes estén a mano."
+      ]
+    },
+    {
+      "id": "dom-a-rozas",
+      "type": "transfer",
+      "title": "Al outlet de Las Rozas",
+      "subtitle": "Uber, unos 25 min",
+      "suggested": true,
+      "start": "2026-12-06T09:30:00+01:00",
+      "startTz": "Europe/Madrid",
+      "end": "2026-12-06T10:00:00+01:00",
+      "endTz": "Europe/Madrid",
+      "places": [
+        "AIRBNB-MADRID-2",
+        "LAS-ROZAS-STYLE"
+      ],
+      "transport": {
+        "to": "LAS-ROZAS-STYLE",
+        "summary": "Lo más cómodo es Uber: unos 25 minutos por la M-40 y la A-6. En transporte público es más de una hora.",
+        "car": [
+          "Uber hasta “Las Rozas The Style Outlets”. Empiece por aquí, que es lo más barato.",
+          "Taxi: calcule unos 30–40 €."
+        ],
+        "transit": [
+          "Metro línea 10 desde Fuencarral hasta Plaza de España.",
+          "Cambie a la línea 3 y bájese en Moncloa (2 paradas).",
+          "En el intercambiador de Moncloa tome el bus interurbano 625, 628 o 629 hacia Las Rozas (unos 30 min). Pregúntele al chofer por la parada de Las Rozas Village / The Style Outlets."
+        ],
+        "transitTime": "Unos 1 h 15 min"
+      },
+      "tips": [
+        "Hoy es domingo y feriado en España (Día de la Constitución). Los outlets y centros comerciales sí abren, pero muchas tiendas pequeñas no."
+      ]
+    },
+    {
+      "id": "dom-rozas",
+      "type": "visit",
+      "title": "Outlets de Las Rozas",
+      "subtitle": "Dos outlets a 1 km uno del otro",
+      "start": "2026-12-06T10:00:00+01:00",
+      "startTz": "Europe/Madrid",
+      "end": "2026-12-06T14:00:00+01:00",
+      "endTz": "Europe/Madrid",
+      "places": [
+        "LAS-ROZAS-STYLE",
+        "LAS-ROZAS-VILLAGE"
+      ],
+      "sights": [
+        {
+          "name": "Las Rozas The Style Outlets (el más barato)",
+          "desc": "El antiguo “Factory”. Marcas deportivas y de ropa con descuento, como Nike Factory Store. Aquí están los precios más bajos. Abre todos los días de 10:00 a 22:00.",
+          "maps": "Las Rozas The Style Outlets"
+        },
+        {
+          "name": "Las Rozas Village",
+          "desc": "Outlet al aire libre de marcas de diseñador, con descuentos de hasta 60 %. Es más bonito para pasear, pero más caro. Los domingos abre de 10:00 a 21:00. Está a unos 15 minutos caminando o 5 en Uber.",
+          "maps": "Las Rozas Village"
+        }
+      ],
+      "tips": [
+        "Turistas de fuera de la UE pueden pedir la devolución del IVA (tax free) en compras grandes. Pida el formulario en la tienda y lleve el pasaporte. Se valida en el aeropuerto el día del regreso.",
+        "Piense en el equipaje: revise cuánto espacio y peso les queda antes de comprar mucho.",
+        "Coman algo en la zona de restaurantes del outlet antes de seguir."
+      ]
+    },
+    {
+      "id": "dom-a-xmadrid",
+      "type": "transfer",
+      "title": "A X-Madrid (Motocard)",
+      "subtitle": "Uber, unos 25 min",
+      "suggested": true,
+      "start": "2026-12-06T14:30:00+01:00",
+      "startTz": "Europe/Madrid",
+      "end": "2026-12-06T15:00:00+01:00",
+      "endTz": "Europe/Madrid",
+      "places": [
+        "LAS-ROZAS-VILLAGE",
+        "X-MADRID"
+      ],
+      "transport": {
+        "to": "X-MADRID",
+        "noUber": false,
+        "summary": "De Las Rozas a Alcorcón son unos 25 minutos en Uber por la M-50. En transporte público es complicado, mejor Uber.",
+        "car": [
+          "Uber hasta “Centro Comercial X-Madrid, Alcorcón”."
+        ]
+      },
+      "tips": []
+    },
+    {
+      "id": "dom-xmadrid",
+      "type": "visit",
+      "title": "Ropa de motocross y enduro",
+      "subtitle": "Motocard X-Madrid · domingo 12:00–20:00",
+      "start": "2026-12-06T15:00:00+01:00",
+      "startTz": "Europe/Madrid",
+      "end": "2026-12-06T17:30:00+01:00",
+      "endTz": "Europe/Madrid",
+      "places": [
+        "X-MADRID"
+      ],
+      "sights": [
+        {
+          "name": "Motocard X-Madrid",
+          "desc": "Cadena grande de tiendas de moto: cascos, botas, guantes, pantalones y jerseys de motocross y enduro. Es la única tienda de Motocard en Madrid que abre los domingos (12:00–20:00). Teléfono: 911 09 15 48.",
+          "maps": "Motocard X-Madrid, Alcorcón"
+        },
+        {
+          "name": "Para ahorrar",
+          "desc": "Busque la sección de outlet o liquidación y las tallas sueltas de temporadas pasadas: son lo más barato. Compare precios con motocard.com en el teléfono, a veces hay ofertas solo en línea.",
+          "maps": "Motocard X-Madrid, Alcorcón"
+        }
+      ],
+      "tips": [
+        "Como es feriado, llame antes para confirmar que abren.",
+        "Plan B: Motocard de la calle Bravo Murillo 14 (centro de Madrid) abre de lunes a sábado de 10:00 a 20:30, cerrada los domingos. Podría ir el lunes 7.",
+        "Los cascos ocupan mucho espacio en la maleta. Considere llevarlo en la mano en el avión, revisando lo que permite su tarifa."
+      ]
+    },
+    {
+      "id": "dom-vuelta",
+      "type": "transfer",
+      "title": "Vuelta al Airbnb",
+      "subtitle": "Uber, unos 30–35 min",
+      "suggested": true,
+      "start": "2026-12-06T17:30:00+01:00",
+      "startTz": "Europe/Madrid",
+      "end": "2026-12-06T18:15:00+01:00",
+      "endTz": "Europe/Madrid",
+      "places": [
+        "X-MADRID",
+        "AIRBNB-MADRID-2"
+      ],
+      "transport": {
+        "to": "AIRBNB-MADRID-2",
+        "summary": "De Alcorcón al Airbnb en Fuencarral son unos 30–35 minutos en Uber por la M-40.",
+        "car": [
+          "Uber hasta Calle de Caldas de Estrach, 6.",
+          "Taxi: calcule unos 35–45 €."
+        ]
+      },
+      "tips": []
+    },
+    {
+      "id": "dom-otras",
+      "type": "visit",
+      "title": "Otras opciones baratas",
+      "subtitle": "Si prefiere quedarse en el centro",
+      "suggested": true,
+      "start": "2026-12-06T18:30:00+01:00",
+      "startTz": "Europe/Madrid",
+      "end": "2026-12-06T19:00:00+01:00",
+      "endTz": "Europe/Madrid",
+      "places": [
+        "PRIMARK-GRANVIA",
+        "RASTRO"
+      ],
+      "sights": [
+        {
+          "name": "El Rastro (solo domingos en la mañana)",
+          "desc": "El mercado callejero más famoso de Madrid, de unas 9:00 a 15:00. Ropa, chaquetas, antigüedades y de todo a precios bajos. Cuidado con los carteristas. Si lo prefiere, puede ir en la mañana en vez de Las Rozas.",
+          "maps": "El Rastro, Madrid"
+        },
+        {
+          "name": "Primark Gran Vía",
+          "desc": "Tienda enorme de ropa muy barata, en pleno centro. En Madrid suele abrir los domingos.",
+          "maps": "Primark, Gran Vía 32, Madrid"
+        },
+        {
+          "name": "Decathlon",
+          "desc": "Ropa deportiva y de montaña buena y barata. Busque “Decathlon” en Google Maps para ver la tienda abierta más cercana.",
+          "maps": "Decathlon Madrid"
+        }
+      ],
+      "tips": [
+        "Es una lista de alternativas, no una hora fija. Úsela si cambia el plan del día."
+      ]
+    },
+    {
+      "id": "lun-a-atocha",
+      "type": "transfer",
+      "title": "Del Airbnb a la estación de Atocha",
+      "subtitle": "Uber a las 6:40",
+      "suggested": true,
+      "start": "2026-12-07T06:40:00+01:00",
+      "startTz": "Europe/Madrid",
+      "end": "2026-12-07T07:05:00+01:00",
+      "endTz": "Europe/Madrid",
+      "places": [
+        "AIRBNB-MADRID-2",
+        "ATOCHA"
+      ],
+      "transport": {
+        "to": "ATOCHA",
+        "summary": "Llegue a Atocha unos 30 minutos antes del tren (a las 7:05). Hay control de equipaje antes del andén.",
+        "car": [
+          "Recomendado: programe la noche anterior un Uber a las 6:40 hasta “Estación Puerta de Atocha – Almudena Grandes”. Son unos 20–25 minutos temprano.",
+          "Taxi: calcule unos 20–25 €."
+        ],
+        "transit": [
+          "El metro abre a las 6:00. Camine 5 minutos a la estación Fuencarral.",
+          "Línea 10 hasta Chamartín (2 paradas).",
+          "Cambie a la línea 1 (azul claro) dirección Valdecarros y bájese en Atocha (unos 25 min).",
+          "Siga los letreros de “Alta Velocidad / Larga Distancia”."
+        ],
+        "transitTime": "Unos 45–50 minutos: salga a las 6:15 si va en metro"
+      },
+      "tips": [
+        "Deje la ropa y la mochila listas la noche anterior."
+      ]
+    },
+    {
+      "id": "tren-iryo-06078",
+      "type": "train",
+      "title": "Tren Madrid → Málaga (ida)",
+      "train": "06078",
+      "operator": "iryo",
+      "duration": "2 h 49 min",
+      "from": "Atocha",
+      "to": "Málaga",
+      "start": "2026-12-07T07:36:00+01:00",
+      "startTz": "Europe/Madrid",
+      "end": "2026-12-07T10:25:00+01:00",
+      "endTz": "Europe/Madrid",
+      "places": [
+        "ATOCHA",
+        "MALAGA-MZ"
+      ],
+      "links": [
+        {
+          "label": "Abrir iryo",
+          "href": "https://iryo.eu/es",
+          "sub": "Billetes, coche y asiento"
+        }
+      ],
+      "tips": [
+        "Los billetes, el coche y el asiento están en la app de iryo o en el PDF. Tenga el código QR listo para el control.",
+        "Los trenes iryo son rojos. Busque en las pantallas el tren 06078 a Málaga-María Zambrano.",
+        "Iryo recomienda llegar con tiempo. El acceso al andén cierra unos minutos antes de la salida.",
+        "Al llegar a Málaga, lo primero es ir a Norber Alonso."
+      ]
+    },
+    {
+      "id": "lun-malaga",
+      "type": "visit",
+      "title": "Paseo por Málaga",
+      "subtitle": "Después de Norber Alonso · tren de regreso a las 18:35",
+      "suggested": true,
+      "start": "2026-12-07T12:45:00+01:00",
+      "startTz": "Europe/Madrid",
+      "end": "2026-12-07T17:40:00+01:00",
+      "endTz": "Europe/Madrid",
+      "places": [
+        "MALAGA-CENTRO"
+      ],
+      "sights": [
+        {
+          "name": "Calle Larios y luces de Navidad",
+          "desc": "La calle peatonal principal. En diciembre tiene uno de los alumbrados navideños más famosos de España, con espectáculo de luz y música al anochecer.",
+          "maps": "Calle Marqués de Larios, Málaga"
+        },
+        {
+          "name": "Catedral de Málaga",
+          "desc": "La llaman “La Manquita” porque le falta una de las dos torres. Se puede subir a las cubiertas para ver la ciudad.",
+          "maps": "Catedral de Málaga"
+        },
+        {
+          "name": "Alcazaba y Teatro Romano",
+          "desc": "Fortaleza árabe con jardines y fuentes, y a sus pies un teatro romano que se ve gratis desde la calle.",
+          "maps": "Alcazaba de Málaga"
+        },
+        {
+          "name": "Castillo de Gibralfaro",
+          "desc": "En lo alto del monte, con la mejor vista de Málaga y el puerto. Es empinado: mejor subir en taxi o en el bus 35 y bajar caminando.",
+          "maps": "Castillo de Gibralfaro, Málaga"
+        },
+        {
+          "name": "Museo Picasso",
+          "desc": "Picasso nació en Málaga. El museo está en el centro histórico. Su casa natal está en la Plaza de la Merced.",
+          "maps": "Museo Picasso Málaga"
+        },
+        {
+          "name": "Puerto, Muelle Uno y La Malagueta",
+          "desc": "Paseo junto al mar con palmeras, y la playa de La Malagueta a 15 minutos caminando. En diciembre suele hacer unos 17 °C de día.",
+          "maps": "Muelle Uno, Málaga"
+        },
+        {
+          "name": "Para comer",
+          "desc": "Espetos de sardinas (asadas en caña junto a la playa), pescaíto frito y, para el café, un “mitad” o “nube”: en Málaga el café se pide distinto. El Mercado de Atarazanas es bueno para picar algo.",
+          "maps": "Mercado Central de Atarazanas, Málaga"
+        }
+      ],
+      "tips": [
+        "Hace más calor que en Madrid: lleve ropa en capas.",
+        "Hoy lunes 7 es feriado en Andalucía (y el 8 también). Algunos museos y tiendas pueden tener horario especial.",
+        "A las 17:40 salga hacia la estación: el tren de regreso sale a las 18:35."
+      ]
+    },
+    {
+      "id": "lun-a-norber",
+      "type": "transfer",
+      "title": "De la estación a Norber Alonso",
+      "subtitle": "Taxi o Uber, unos 10 min",
+      "priority": true,
+      "start": "2026-12-07T10:25:00+01:00",
+      "startTz": "Europe/Madrid",
+      "end": "2026-12-07T10:50:00+01:00",
+      "endTz": "Europe/Madrid",
+      "places": [
+        "MALAGA-MZ",
+        "NORBER-ALONSO"
+      ],
+      "transport": {
+        "to": "NORBER-ALONSO",
+        "summary": "Directo desde la estación: unos 10 minutos en taxi o Uber (3,5 km al oeste).",
+        "car": [
+          "Taxi: hay parada a la salida de la estación María Zambrano. Diga “Calle la Bohème 46, Cruz de Humilladero”.",
+          "Uber o Cabify también funcionan en Málaga."
+        ],
+        "transit": [
+          "Caminando son unos 45 minutos. Mejor taxi para no perder tiempo."
+        ],
+        "transitTime": "45 min a pie"
+      },
+      "tips": []
+    },
+    {
+      "id": "lun-norber",
+      "type": "visit",
+      "title": "Norber Alonso CSC",
+      "subtitle": "PRIORIDAD DEL DÍA · Calle la Bohème 46",
+      "priority": true,
+      "alert": "El lunes 7 de diciembre de 2026 es feriado en Andalucía. La tienda podría estar cerrada. Escríbales por WhatsApp antes del viaje para confirmar que los atienden ese día y a qué hora, o para coordinar la entrega.",
+      "start": "2026-12-07T10:50:00+01:00",
+      "startTz": "Europe/Madrid",
+      "end": "2026-12-07T12:15:00+01:00",
+      "endTz": "Europe/Madrid",
+      "places": [
+        "NORBER-ALONSO"
+      ],
+      "links": [
+        {
+          "label": "Escribir por WhatsApp",
+          "href": "https://wa.me/34631013558",
+          "sub": "+34 631 01 35 58 · confirmar horario y pedido"
+        },
+        {
+          "label": "Llamar",
+          "href": "tel:+34631013558",
+          "sub": "+34 631 01 35 58"
+        },
+        {
+          "label": "Sitio web",
+          "href": "https://norberalonsocsc.com/",
+          "sub": "norberalonsocsc.com"
+        }
+      ],
+      "tips": [
+        "Esta es la visita más importante del día. Todo lo demás en Málaga va después.",
+        "Lleve el modelo, la referencia o una captura del producto que quieren comprar.",
+        "Pregunte si dan factura para la devolución del IVA (tax free) y si pueden empacarlo bien para el avión.",
+        "Piense en el equipaje del vuelo de regreso: pregunte el tamaño y el peso de la caja."
+      ]
+    },
+    {
+      "id": "lun-norber-centro",
+      "type": "transfer",
+      "title": "De Norber Alonso al centro de Málaga",
+      "subtitle": "Taxi o Uber, unos 10–15 min",
+      "suggested": true,
+      "start": "2026-12-07T12:15:00+01:00",
+      "startTz": "Europe/Madrid",
+      "end": "2026-12-07T12:45:00+01:00",
+      "endTz": "Europe/Madrid",
+      "places": [
+        "NORBER-ALONSO",
+        "MALAGA-CENTRO"
+      ],
+      "transport": {
+        "to": "MALAGA-CENTRO",
+        "summary": "Al centro histórico son unos 10–15 minutos en taxi o Uber.",
+        "car": [
+          "Taxi o Uber hasta “Calle Larios”."
+        ],
+        "transit": [
+          "Pregunte en la tienda por el bus urbano (EMT) más cercano hacia la Alameda Principal."
+        ],
+        "transitTime": "Unos 25–30 min en bus"
+      },
+      "tips": [
+        "Si compraron algo grande, considere volver a dejarlo antes de pasear o pregunte si se lo guardan en la tienda."
+      ]
+    },
+    {
+      "id": "lun-centro-estacion",
+      "type": "transfer",
+      "title": "Del centro a la estación María Zambrano",
+      "subtitle": "20 min a pie o 10 en taxi",
+      "suggested": true,
+      "start": "2026-12-07T17:40:00+01:00",
+      "startTz": "Europe/Madrid",
+      "end": "2026-12-07T18:10:00+01:00",
+      "endTz": "Europe/Madrid",
+      "places": [
+        "MALAGA-CENTRO",
+        "MALAGA-MZ"
+      ],
+      "transport": {
+        "to": "MALAGA-MZ",
+        "summary": "Llegue a la estación unos 25–30 minutos antes del tren (a las 18:10). Hay control de equipaje.",
+        "car": [
+          "Taxi o Uber desde el centro: unos 10 minutos. Diga “Estación María Zambrano”."
+        ],
+        "transit": [
+          "Caminando: desde la Calle Larios vaya a la Alameda Principal, cruce el río Guadalmedina y siga hasta la estación (unos 20 min).",
+          "O tome el tren de Cercanías C1 en “Málaga Centro-Alameda” una parada hasta María Zambrano."
+        ],
+        "transitTime": "Unos 20 minutos"
+      },
+      "tips": [
+        "Si compraron algo grande en Norber Alonso, cuente con más tiempo para el control de equipaje."
+      ]
+    },
+    {
+      "id": "tren-iryo-06189",
+      "type": "train",
+      "title": "Tren Málaga → Madrid (regreso)",
+      "train": "06189",
+      "operator": "iryo",
+      "duration": "2 h 48 min",
+      "from": "Málaga",
+      "to": "Atocha",
+      "start": "2026-12-07T18:35:00+01:00",
+      "startTz": "Europe/Madrid",
+      "end": "2026-12-07T21:23:00+01:00",
+      "endTz": "Europe/Madrid",
+      "places": [
+        "MALAGA-MZ",
+        "ATOCHA"
+      ],
+      "links": [
+        {
+          "label": "Abrir iryo",
+          "href": "https://iryo.eu/es",
+          "sub": "Billetes, coche y asiento"
+        }
+      ],
+      "tips": [
+        "Los asientos del regreso son distintos a los de la ida. Revíselos en la app de iryo o en el PDF.",
+        "Busque en las pantallas el tren 06189 a Madrid-Puerta de Atocha.",
+        "Hay cafetería a bordo si quieren cenar algo en el tren."
+      ]
+    },
+    {
+      "id": "lun-atocha-airbnb",
+      "type": "transfer",
+      "title": "De Atocha al Airbnb",
+      "subtitle": "Uber recomendado de noche",
+      "suggested": true,
+      "start": "2026-12-07T21:23:00+01:00",
+      "startTz": "Europe/Madrid",
+      "end": "2026-12-07T22:10:00+01:00",
+      "endTz": "Europe/Madrid",
+      "places": [
+        "ATOCHA",
+        "AIRBNB-MADRID-2"
+      ],
+      "transport": {
+        "to": "AIRBNB-MADRID-2",
+        "summary": "De noche y después de un día largo, lo más cómodo es Uber o taxi: unos 20–25 minutos.",
+        "car": [
+          "Siga los letreros de “Taxi” o “VTC” al salir de la zona de llegadas de Alta Velocidad.",
+          "Taxi: calcule unos 20–25 €."
+        ],
+        "transit": [
+          "Siga los letreros de Metro hasta la estación Atocha (línea 1).",
+          "Línea 1 (azul claro) dirección Pinar de Chamartín hasta Chamartín (unos 25 min).",
+          "Cambie a la línea 10 dirección Hospital Infanta Sofía y bájese en Fuencarral (2 paradas).",
+          "Camine unos 5 minutos hasta el Airbnb."
+        ],
+        "transitTime": "Unos 45–50 minutos"
+      },
+      "tips": []
+    },
+    {
+      "id": "mar-manana",
+      "type": "visit",
+      "title": "Mañana tranquila",
+      "subtitle": "Último día libre: sin madrugar",
+      "suggested": true,
+      "start": "2026-12-08T09:00:00+01:00",
+      "startTz": "Europe/Madrid",
+      "end": "2026-12-08T10:30:00+01:00",
+      "endTz": "Europe/Madrid",
+      "places": [
+        "AIRBNB-MADRID-2"
+      ],
+      "tips": [
+        "Ayer fue un día largo (Málaga). Hoy desayunen con calma.",
+        "Hoy es feriado en España (Inmaculada Concepción). En el centro de Madrid la mayoría de tiendas y restaurantes abren, pero algunas tiendas pequeñas no."
+      ]
+    },
+    {
+      "id": "mar-a-sol",
+      "type": "transfer",
+      "title": "Al centro (Puerta del Sol)",
+      "subtitle": "Metro 10 + 1, o Uber",
+      "suggested": true,
+      "start": "2026-12-08T10:30:00+01:00",
+      "startTz": "Europe/Madrid",
+      "end": "2026-12-08T11:10:00+01:00",
+      "endTz": "Europe/Madrid",
+      "places": [
+        "AIRBNB-MADRID-2",
+        "SOL"
+      ],
+      "transport": {
+        "to": "SOL",
+        "summary": "Unos 20–25 minutos en Uber o 35 minutos en metro.",
+        "car": [
+          "Uber hasta “Puerta del Sol”. Taxi: unos 20–25 €."
+        ],
+        "transit": [
+          "Camine 5 minutos al metro Fuencarral.",
+          "Línea 10 dirección Puerta del Sur hasta Tribunal (unos 20 min).",
+          "Cambie a la línea 1 (azul claro) dirección Valdecarros y bájese en Sol (2 paradas)."
+        ],
+        "transitTime": "Unos 35 minutos"
+      },
+      "tips": []
+    },
+    {
+      "id": "mar-centro",
+      "type": "visit",
+      "title": "Paseo por el centro",
+      "subtitle": "Sol, Plaza Mayor, Palacio Real",
+      "start": "2026-12-08T11:10:00+01:00",
+      "startTz": "Europe/Madrid",
+      "end": "2026-12-08T13:00:00+01:00",
+      "endTz": "Europe/Madrid",
+      "places": [
+        "SOL"
+      ],
+      "sights": [
+        {
+          "name": "Puerta del Sol",
+          "desc": "El kilómetro 0 de España (está marcado en el piso frente a la Real Casa de Correos) y la estatua del Oso y el Madroño.",
+          "maps": "Puerta del Sol, Madrid"
+        },
+        {
+          "name": "Plaza Mayor y mercado de Navidad",
+          "desc": "La plaza más famosa de Madrid. En diciembre tiene el mercadillo navideño con puestos de adornos, figuras para el portal y gorros divertidos.",
+          "maps": "Plaza Mayor, Madrid"
+        },
+        {
+          "name": "Mercado de San Miguel",
+          "desc": "Mercado de hierro y vidrio al lado de la Plaza Mayor, lleno de puestos de tapas. Ideal para picar algo de pie.",
+          "maps": "Mercado de San Miguel, Madrid"
+        },
+        {
+          "name": "Palacio Real y Catedral de la Almudena",
+          "desc": "A 10 minutos caminando por la calle Mayor. Hoy es la fiesta de la Inmaculada: la catedral puede tener misas especiales. Entre en silencio.",
+          "maps": "Catedral de la Almudena, Madrid"
+        }
+      ],
+      "tips": [
+        "Cuidado con los carteristas en Sol y la Plaza Mayor: bolso al frente y teléfono guardado."
+      ]
+    },
+    {
+      "id": "mar-te",
+      "type": "visit",
+      "title": "Comprar tés",
+      "subtitle": "Tiendas de té junto a la Plaza Mayor",
+      "priority": true,
+      "start": "2026-12-08T13:00:00+01:00",
+      "startTz": "Europe/Madrid",
+      "end": "2026-12-08T14:00:00+01:00",
+      "endTz": "Europe/Madrid",
+      "places": [
+        "TEAPOTS"
+      ],
+      "alert": "Hoy es feriado. Antes de ir, revise en Google Maps que la tienda esté abierta hoy. Si una está cerrada, hay otras a pocos minutos.",
+      "sights": [
+        {
+          "name": "Teapots",
+          "desc": "Tienda y salón de té con más de 900 tés e infusiones, a pasos de la Plaza Mayor (Calle de Postas 26). La opción con más variedad.",
+          "maps": "Teapots, Calle de Postas 26, Madrid"
+        },
+        {
+          "name": "Tea Shop (Calle Mayor 12)",
+          "desc": "Cadena española con más de 120 tés, infusiones y rooibos, entre Sol y la Plaza Mayor. También tiene tiendas en Calle Fuencarral 58 y Montera 37.",
+          "maps": "Tea Shop, Calle Mayor 12, Madrid"
+        },
+        {
+          "name": "Té & Aromas",
+          "desc": "Tienda pequeña en la Plazuela de San Ginés 3, justo al lado de la Chocolatería San Ginés.",
+          "maps": "Plazuela de San Ginés 3, Madrid"
+        },
+        {
+          "name": "El Jardín Secreto (Salvador Bachiller)",
+          "desc": "Salón de té escondido dentro de la tienda Salvador Bachiller, en la calle Montera, cerca del metro Gran Vía. Buen lugar para sentarse a tomar uno.",
+          "maps": "Salvador Bachiller, Calle Montera, Madrid"
+        }
+      ],
+      "tips": [
+        "Pida que le empaquen el té en bolsas cerradas o latas: viaja mejor en la maleta.",
+        "El té seco se puede llevar en el equipaje sin problema. Guarde el recibo por si lo piden en aduana en Costa Rica.",
+        "Si compra mucho, pregunte por la devolución del IVA (tax free)."
+      ]
+    },
+    {
+      "id": "mar-almuerzo",
+      "type": "visit",
+      "title": "Almuerzo y chocolate con churros",
+      "subtitle": "Cerca de Sol",
+      "start": "2026-12-08T14:00:00+01:00",
+      "startTz": "Europe/Madrid",
+      "end": "2026-12-08T15:30:00+01:00",
+      "endTz": "Europe/Madrid",
+      "places": [
+        "SOL"
+      ],
+      "sights": [
+        {
+          "name": "Chocolatería San Ginés",
+          "desc": "La más famosa de Madrid, abierta desde 1894. Chocolate espeso con churros o porras. Suele haber fila, pero avanza rápido.",
+          "maps": "Chocolatería San Ginés, Madrid"
+        },
+        {
+          "name": "Bocadillo de calamares",
+          "desc": "El clásico de Madrid: pan con calamares fritos, en los bares alrededor de la Plaza Mayor. Barato y rico.",
+          "maps": "bocadillo de calamares Plaza Mayor Madrid"
+        },
+        {
+          "name": "Menú del día",
+          "desc": "En un día feriado puede no haber “menú del día”, pero muchos restaurantes tienen platos combinados a buen precio.",
+          "maps": "restaurantes Puerta del Sol Madrid"
+        }
+      ],
+      "tips": []
+    },
+    {
+      "id": "mar-retiro",
+      "type": "visit",
+      "title": "Paseo por el Retiro",
+      "subtitle": "Parque tranquilo · 20 min a pie o metro 2",
+      "suggested": true,
+      "start": "2026-12-08T15:30:00+01:00",
+      "startTz": "Europe/Madrid",
+      "end": "2026-12-08T17:00:00+01:00",
+      "endTz": "Europe/Madrid",
+      "places": [
+        "RETIRO"
+      ],
+      "sights": [
+        {
+          "name": "Estanque grande",
+          "desc": "El lago con el monumento a Alfonso XII. Se puede sentar en una banca a ver la gente.",
+          "maps": "Estanque Grande del Retiro, Madrid"
+        },
+        {
+          "name": "Palacio de Cristal",
+          "desc": "Un palacio de vidrio y hierro en medio del parque, junto a un laguito. La entrada es gratis.",
+          "maps": "Palacio de Cristal, Madrid"
+        }
+      ],
+      "tips": [
+        "Para llegar desde Sol: metro línea 2 dirección Las Rosas hasta Retiro (4 paradas), o unos 20–25 minutos caminando por la calle Alcalá.",
+        "Oscurece cerca de las 17:50. Salga del parque antes."
+      ]
+    },
+    {
+      "id": "mar-prado",
+      "type": "visit",
+      "title": "Museo del Prado (opcional, gratis)",
+      "subtitle": "Entrada gratis 17:00–19:00 en festivos",
+      "suggested": true,
+      "start": "2026-12-08T17:00:00+01:00",
+      "startTz": "Europe/Madrid",
+      "end": "2026-12-08T18:30:00+01:00",
+      "endTz": "Europe/Madrid",
+      "places": [
+        "PRADO"
+      ],
+      "sights": [
+        {
+          "name": "Las Meninas, de Velázquez",
+          "desc": "La obra más famosa del museo, en la sala 12.",
+          "maps": "Museo del Prado, Madrid"
+        },
+        {
+          "name": "Goya y El Bosco",
+          "desc": "Las Pinturas Negras de Goya y “El jardín de las delicias” de El Bosco. Pida un mapa en la entrada.",
+          "maps": "Museo del Prado, Madrid"
+        }
+      ],
+      "tips": [
+        "Los domingos y festivos la entrada es gratis de 17:00 a 19:00. Puede haber fila: llegue un poco antes de las 17:00.",
+        "Queda a unos 10 minutos caminando del Retiro.",
+        "Si están cansados, sáltense esto y vuelvan a descansar: mañana el vuelo es temprano."
+      ]
+    },
+    {
+      "id": "mar-vuelta",
+      "type": "transfer",
+      "title": "Vuelta al Airbnb",
+      "subtitle": "Uber o metro 1 + 10",
+      "suggested": true,
+      "start": "2026-12-08T18:30:00+01:00",
+      "startTz": "Europe/Madrid",
+      "end": "2026-12-08T19:15:00+01:00",
+      "endTz": "Europe/Madrid",
+      "places": [
+        "PRADO",
+        "AIRBNB-MADRID-2"
+      ],
+      "transport": {
+        "to": "AIRBNB-MADRID-2",
+        "summary": "Unos 25 minutos en Uber o 40 minutos en metro.",
+        "car": [
+          "Uber hasta Calle de Caldas de Estrach, 6. Taxi: unos 20–25 €."
+        ],
+        "transit": [
+          "Camine a la estación de metro Estación del Arte (línea 1), a 5 minutos del Prado.",
+          "Línea 1 dirección Pinar de Chamartín hasta Chamartín.",
+          "Cambie a la línea 10 y bájese en Fuencarral (2 paradas)."
+        ],
+        "transitTime": "Unos 40 minutos"
+      },
+      "tips": []
+    },
+    {
+      "id": "mar-maletas",
+      "type": "hotel",
+      "title": "Preparar maletas y dormir temprano",
+      "subtitle": "Mañana salen a las 6:55",
+      "suggested": true,
+      "start": "2026-12-08T20:00:00+01:00",
+      "startTz": "Europe/Madrid",
+      "end": "2026-12-08T21:30:00+01:00",
+      "endTz": "Europe/Madrid",
+      "places": [
+        "AIRBNB-MADRID-2"
+      ],
+      "hotel": "airbnb-madrid-2",
+      "tips": [
+        "Haga el check-in en línea del vuelo de Air France (se abre 30 horas antes).",
+        "Programe el Uber de las 6:55 al aeropuerto, Terminal 2.",
+        "Tenga los formularios de devolución del IVA (tax free) y las compras juntos y a mano para validarlos en el aeropuerto.",
+        "Revise el peso de las maletas, sobre todo si llevan compras de Norber Alonso o del outlet.",
+        "Pasaportes, cargadores y medicinas en el bolso de mano.",
+        "Avísele a Lin que salen temprano y pregunte dónde dejar las llaves."
+      ]
+    }
+  ],
+  "hotels": [
+    {
+      "id": "airbnb-madrid-1",
+      "name": "Habitación en Madrid (Airbnb)",
+      "host": "Sandra",
+      "place": "AIRBNB-MADRID-1",
+      "checkIn": "2026-11-28T16:00:00+01:00",
+      "checkOut": "2026-11-30T13:00:00+01:00",
+      "tz": "Europe/Madrid",
+      "app": {
+        "label": "Abrir Airbnb",
+        "href": "https://www.airbnb.com/trips"
+      },
+      "kind": "Airbnb",
+      "arriveAt": "2026-11-28T16:40:00+01:00",
+      "leaveAt": "2026-11-30T03:45:00+01:00"
+    },
+    {
+      "id": "airbnb-bru-1",
+      "kind": "Airbnb",
+      "name": "Habitación en Bruselas (Airbnb)",
+      "host": "Maria De Lourdes",
+      "place": "AIRBNB-BRU-1",
+      "checkIn": "2026-11-30T16:00:00+01:00",
+      "checkOut": "2026-12-05T10:00:00+01:00",
+      "leaveAt": "2026-12-05T06:30:00+01:00",
+      "tz": "Europe/Brussels",
+      "notes": [
+        "Su habitación: “Cozy Room in Co-Living (2.2) Heron C”. Es una casa compartida (co-living)."
+      ],
+      "app": {
+        "label": "Abrir Airbnb",
+        "href": "https://www.airbnb.com/trips"
+      }
+    },
+    {
+      "id": "airbnb-madrid-2",
+      "kind": "Airbnb",
+      "name": "Habitación en Madrid (Airbnb, Fuencarral)",
+      "host": "Lin",
+      "place": "AIRBNB-MADRID-2",
+      "checkIn": "2026-12-05T14:00:00+01:00",
+      "checkOut": "2026-12-09T12:00:00+01:00",
+      "leaveAt": "2026-12-09T06:55:00+01:00",
+      "tz": "Europe/Madrid",
+      "app": {
+        "label": "Abrir Airbnb",
+        "href": "https://www.airbnb.com/trips"
+      }
+    }
+  ],
+  "links": [
+    {
+      "label": "Abrir Air France",
+      "href": "https://www.airfrance.com/"
+    }
+  ],
+  "stages": [
+    {
+      "name": "Viaje de ida",
+      "from": "2026-11-27",
+      "to": "2026-11-27",
+      "note": "San José → París → Madrid"
+    },
+    {
+      "name": "Madrid",
+      "from": "2026-11-28",
+      "to": "2026-11-29",
+      "note": "Airbnb en Carabanchel (Sandra)"
+    },
+    {
+      "name": "Bruselas",
+      "from": "2026-11-30",
+      "to": "2026-12-04",
+      "note": "Airbnb en Saint-Gilles (Maria De Lourdes)"
+    },
+    {
+      "name": "Madrid",
+      "from": "2026-12-05",
+      "to": "2026-12-08",
+      "note": "Airbnb en Fuencarral (Lin)"
+    },
+    {
+      "name": "Regreso",
+      "from": "2026-12-09",
+      "to": "2026-12-09",
+      "note": "Madrid → París → San José"
+    }
+  ]
+}
