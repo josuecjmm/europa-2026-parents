@@ -223,7 +223,7 @@ function defaultDate() {
 function readUrl() {
   const q = new URLSearchParams(location.search);
   const v = q.get('v');
-  state.view = ['dia', 'resumen', 'viaje', 'aduanas'].includes(v) ? v : 'dia';
+  state.view = ['internet', 'dia', 'resumen', 'viaje', 'aduanas'].includes(v) ? v : 'dia';
   const d = q.get('d');
   state.date = d && dayByKey(d) ? d : defaultDate();
   const e = q.get('e');
@@ -673,6 +673,145 @@ function renderSheet() {
 
 /* ---------- Render ---------- */
 let lastRendered = '';
+/* ---------- Internet (Holafly eSIM) view ---------- */
+// Drawn iPhone screens (illustrations, not screenshots). The row with `hl` gets a red circle and a label.
+const IOS_ICONS = {
+  avion: ['#ff9500', '<path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z"/>'],
+  wifi: ['#007aff', '<path d="M2 8.5a15 15 0 0 1 20 0M5 12a10 10 0 0 1 14 0M8.5 15.5a5 5 0 0 1 7 0M12 19h.01" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/>'],
+  bt: ['#007aff', '<path d="m7 7 10 10-5 4V3l5 4L7 17" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>'],
+  celular: ['#34c759', '<path d="M5 20v-4M10 20v-8M15 20V8M20 20V4" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round"/>'],
+  bateria: ['#34c759', '<rect x="3" y="8" width="16" height="8" rx="2" fill="none" stroke="#fff" stroke-width="2"/><path d="M21 11v2" stroke="#fff" stroke-width="2"/>'],
+};
+function iosRow({ label, value = '', icon = '', toggle, chevron = false, check = false, hl = '' }) {
+  const ic = icon ? `<span class="ios-ic" style="background:${IOS_ICONS[icon][0]}"><svg viewBox="0 0 24 24" fill="#fff">${IOS_ICONS[icon][1]}</svg></span>` : '';
+  const right = toggle !== undefined
+    ? `<span class="ios-tog${toggle ? ' on' : ''}"></span>`
+    : `${value ? `<span class="ios-val">${value}</span>` : ''}${check ? '<span class="ios-check">✓</span>' : ''}${chevron ? '<span class="ios-chev">›</span>' : ''}`;
+  return `<div class="ios-row${hl ? ' hl' : ''}">${ic}<span class="ios-label">${label}</span>${right}${hl ? `<span class="ios-tap">${hl}</span>` : ''}</div>`;
+}
+function iosShot({ title, back = '', groups, caption }) {
+  const body = groups.map((g) => `${g.head ? `<div class="ios-head">${g.head}</div>` : ''}
+      <div class="ios-group">${g.rows.map(iosRow).join('')}</div>
+      ${g.foot ? `<div class="ios-foot">${g.foot}</div>` : ''}`).join('');
+  return `<figure class="ios">
+      <div class="ios-phone" aria-hidden="true">
+        <div class="ios-status"><span>10:24</span><span class="ios-island"></span><span class="ios-sig">▂▄▆█ 4G</span></div>
+        <div class="ios-nav">${back ? `<span class="ios-back">‹ ${back}</span>` : '<span></span>'}<span class="ios-title">${title}</span><span></span></div>
+        ${body}
+      </div>
+      <figcaption>${caption}</figcaption>
+    </figure>`;
+}
+function iosStatusShot(caption) {
+  return `<figure class="ios">
+      <div class="ios-phone ios-short" aria-hidden="true">
+        <div class="ios-status big hl"><span>10:24</span><span class="ios-island"></span><span class="ios-sig">▂▄▆█ 4G</span></div>
+        <div class="ios-home"><span class="ios-app" style="background:#25d366"></span><span class="ios-app" style="background:#34a853"></span><span class="ios-app" style="background:#007aff"></span><span class="ios-app" style="background:#ff9500"></span></div>
+      </div>
+      <figcaption>${caption}</figcaption>
+    </figure>`;
+}
+
+function renderInternetView() {
+  const step = (n, title, items, note = '', shots = []) => `<section class="card leg esim-step">
+      <div class="esim-text">
+        <h3><span class="esim-n">${n}</span>${title}</h3>
+        <ol>${items.map((i) => `<li>${i}</li>`).join('')}</ol>
+        ${note ? `<p class="note">${note}</p>` : ''}
+      </div>
+      ${shots.length ? `<div class="esim-shots">${shots.join('')}</div>` : ''}
+      ${shots.length > 1 ? `<p class="esim-swipe">Deslice a la izquierda para ver los ${shots.length} pasos →</p>` : ''}
+    </section>`;
+
+  const lineRows = (activa, roaming, hl) => [
+    { label: 'Activar esta línea', toggle: activa, hl: hl === 'activa' ? 'Encender' : '' },
+    { label: 'Operador', value: 'Automático', chevron: true },
+    { label: 'Roaming de datos', toggle: roaming, hl: hl === 'roaming' ? (roaming ? 'Encender' : 'Apagado') : '' },
+    { label: 'Modo de datos', value: 'Estándar', chevron: true },
+  ];
+
+  $('#main').innerHTML = `<div class="view-head"><div class="titles">
+      <h2>Internet en Europa (eSIM Holafly)</h2>
+      <p>La eSIM ya está instalada en el iPhone. Solo hay que encenderla al llegar. Toque donde está el <strong class="esim-red">círculo rojo</strong>.</p>
+    </div></div>
+    <div class="customs">
+      <section class="card customs-summary">
+        <dl class="facts">
+          <div><dt>Cuándo</dt><dd>Al aterrizar<small>En París, sáb 28 nov</small></dd></div>
+          <div><dt>Qué incluye</dt><dd>Solo internet<small>No trae número de teléfono</small></dd></div>
+        </dl>
+        <p class="note">No la encienda en Costa Rica: el plan empieza a contar cuando se conecta en Europa. <strong>Nunca borre la eSIM</strong>; si se borra, no se puede volver a instalar.</p>
+        <p class="note">Los dibujos son una guía. En su iPhone los nombres pueden cambiar un poco: la línea de Costa Rica puede decir “Principal” y la de Holafly “Holafly”, “Viaje” o “Secundaria”.</p>
+      </section>
+      ${step(1, 'Encender la eSIM de Holafly', [
+        'Al aterrizar, quite el <strong>modo avión</strong>.',
+        'Abra <strong>Ajustes</strong> (el engranaje gris) y toque <strong>Celular</strong> (en algunos iPhone dice <strong>Datos móviles</strong>).',
+        'En la parte de <strong>SIM</strong>, toque la línea de <strong>Holafly</strong>.',
+        'Encienda <strong>“Activar esta línea”</strong> (el botón se pone verde).',
+      ], '', [
+        iosShot({ title: 'Ajustes', groups: [{ rows: [
+          { label: 'Modo avión', icon: 'avion', toggle: false },
+          { label: 'Wi‑Fi', icon: 'wifi', value: 'No conectado', chevron: true },
+          { label: 'Bluetooth', icon: 'bt', value: 'Activado', chevron: true },
+          { label: 'Celular', icon: 'celular', chevron: true, hl: 'Tocar' },
+          { label: 'Batería', icon: 'bateria', chevron: true },
+        ] }], caption: 'a. Ajustes → Celular' }),
+        iosShot({ title: 'Celular', back: 'Ajustes', groups: [
+          { rows: [{ label: 'Datos celulares', value: 'Principal', chevron: true }] },
+          { head: 'SIM', rows: [
+            { label: 'Principal', value: 'Activado', chevron: true },
+            { label: 'Holafly', value: 'Desactivado', chevron: true, hl: 'Tocar' },
+          ] },
+        ], caption: 'b. Toque la línea Holafly' }),
+        iosShot({ title: 'Holafly', back: 'Celular', groups: [{ rows: lineRows(true, false, 'activa') }], caption: 'c. Encienda “Activar esta línea”' }),
+      ])}
+      ${step(2, 'Activar el roaming en la eSIM', [
+        'En esa misma pantalla de la línea Holafly, encienda <strong>“Roaming de datos”</strong>.',
+      ], 'Sin el roaming encendido la eSIM <strong>no funciona</strong>. En la eSIM de Holafly el roaming no tiene costo extra.', [
+        iosShot({ title: 'Holafly', back: 'Celular', groups: [{ rows: lineRows(true, true, 'roaming') }], caption: 'Las dos en verde' }),
+      ])}
+      ${step(3, 'Usar Holafly para internet', [
+        'Vuelva a <strong>Ajustes</strong> → <strong>Celular</strong>.',
+        'Toque <strong>“Datos celulares”</strong> y elija <strong>Holafly</strong> (aparece la marca ✓).',
+        'Apague <strong>“Permitir cambio de datos celulares”</strong>, para que el teléfono no use la línea de Costa Rica.',
+      ], '', [
+        iosShot({ title: 'Datos celulares', back: 'Celular', groups: [
+          { rows: [
+            { label: 'Principal' },
+            { label: 'Holafly', check: true, hl: 'Elegir' },
+          ] },
+          { rows: [{ label: 'Permitir cambio de datos celulares', toggle: false, hl: 'Apagado' }],
+            foot: 'Así el iPhone usa solo Holafly para internet.' },
+        ], caption: 'Holafly con ✓ y el cambio apagado' }),
+      ])}
+      ${step(4, 'Proteger la línea de Costa Rica', [
+        'En <strong>Ajustes</strong> → <strong>Celular</strong>, toque la línea de Costa Rica (<strong>Principal</strong>).',
+        'Deje <strong>“Roaming de datos” apagado</strong> (gris) en esa línea.',
+        'Puede dejar la línea encendida para recibir mensajes de texto (por ejemplo, códigos del banco).',
+      ], 'Así evitan cobros de roaming de su operador de Costa Rica. Contestar llamadas normales en Europa puede tener costo: mejor use WhatsApp.', [
+        iosShot({ title: 'Principal', back: 'Celular', groups: [{ rows: lineRows(true, false, 'roaming') }], caption: 'Línea de Costa Rica: roaming en gris' }),
+      ])}
+      ${step(5, 'Revisar que funciona', [
+        'Arriba a la derecha debe ver las rayitas de señal y <strong>4G</strong> o <strong>5G</strong>.',
+        'Abra WhatsApp o Google Maps y revise que carguen.',
+      ], 'Si no hay internet: ponga el modo avión 10 segundos y quítelo. Si sigue sin funcionar, apague y encienda el iPhone. Revise de nuevo que el roaming de Holafly esté encendido.', [
+        iosStatusShot('Señal y 4G arriba a la derecha'),
+      ])}
+      ${step(6, 'Al volver a Costa Rica', [
+        'En <strong>Ajustes</strong> → <strong>Celular</strong> → <strong>Datos celulares</strong>, elija otra vez la línea de Costa Rica (<strong>Principal</strong>).',
+        'Toque la línea de Holafly y apague <strong>“Activar esta línea”</strong>.',
+      ], '', [
+        iosShot({ title: 'Datos celulares', back: 'Celular', groups: [
+          { rows: [
+            { label: 'Principal', check: true, hl: 'Elegir' },
+            { label: 'Holafly' },
+          ] },
+        ], caption: 'De vuelta a la línea de Costa Rica' }),
+      ])}
+      <p class="note">Las llamadas por WhatsApp funcionan con la eSIM. Las llamadas y mensajes normales siguen llegando a la línea de Costa Rica.</p>
+    </div>`;
+}
+
 function render() {
   const key = `${state.view}|${state.date}|${state.tzMode}`;
   const viewChanged = key !== lastRendered;
@@ -682,8 +821,9 @@ function render() {
     if (state.view === 'dia') renderDayView();
     else if (state.view === 'viaje') renderTripView();
     else if (state.view === 'resumen') renderSummaryView();
+    else if (state.view === 'internet') renderInternetView();
     else renderCustomsView();
-    const titles = { dia: fmtDayLong(noonOf(state.date), 'UTC'), viaje: 'Todo el viaje', resumen: 'Resumen', aduanas: 'Aduanas' };
+    const titles = { internet: 'Internet (eSIM)', dia: fmtDayLong(noonOf(state.date), 'UTC'), viaje: 'Todo el viaje', resumen: 'Resumen', aduanas: 'Aduanas' };
     document.title = `${titles[state.view]} · ${state.data.trip.title}`;
     if (state.view === 'dia') requestAnimationFrame(scrollDayIntoView);
     else window.scrollTo({ top: 0, behavior: 'instant' });
@@ -763,8 +903,16 @@ $('#install-native').addEventListener('click', async () => {
   $('#install').close();
 });
 
+const IS_LOCAL_DEV = ['localhost', '127.0.0.1'].includes(location.hostname);
+
 if ('serviceWorker' in navigator) {
-  window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(() => {}));
+  if (IS_LOCAL_DEV) {
+    // No offline cache while developing: every reload shows the latest files.
+    navigator.serviceWorker.getRegistrations().then((regs) => regs.forEach((r) => r.unregister()));
+    if (window.caches) caches.keys().then((keys) => keys.forEach((k) => caches.delete(k)));
+  } else {
+    window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(() => {}));
+  }
 }
 
 /* ---------- Boot ---------- */
